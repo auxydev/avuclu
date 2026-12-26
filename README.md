@@ -1,6 +1,6 @@
 # 🧠 Yapay Zekâ — Sınav Çalışma Notları
 
-> Hocanın derste "buradan soru çıkacak" dediği konular + yüklenen iki PDF'in (*7-YapayZeka ilk* ve *Makine Öğrenmesine Giriş — Banu Diri*) özeti.
+> Hocanın derste "buradan soru çıkacak" dediği konular + yüklenen iki PDF'in (*7-YapayZeka ilk* ve *Makine Öğrenmesine Giriş — Banu Diri*) özeti + bulanık mantık, genetik algoritma, veri bilimi ve YZ'ye giriş konuları.
 > **⭐ En önemli konu: Karınca Kolonisi Optimizasyonu** — bu yüzden en detaylı bölüm o.
 >
 > 📝 Notlar **formül ve sayısal hesap içermez**; kavramlar, karşılaştırmalar ve sınavda sorulabilecek kilit bilgiler üzerine kuruludur.
@@ -16,12 +16,15 @@
 3. [📚 Uzman Sistemler](#3-uzman-sistemler-expert-systems)
 4. [🧩 Yapay Zekâda Çıkarım (Inference) Nasıl Yapılır?](#4-yapay-zekâda-çıkarım-inference-nasıl-yapılır)
 5. [🤖 Agentic AI ve Gerçek Dünya Uygulamaları](#5-agentic-ai-ajan-tabanlı-yapay-zekâ)
-6. [📊 Makine Öğrenmesi: Sınıflandırma, Karışıklık Matrisi, ROC](#6-makine-öğrenmesi-algoritmaları-ve-değerlendirme-ölçütleri)
+6. [📊 Makine Öğrenmesi: Algoritmalar, Karışıklık Matrisi, ROC](#6-makine-öğrenmesi-algoritmaları-ve-değerlendirme-ölçütleri)
 7. [⚡ Nöronların Haberleşmesi ve Beynin Veriyi Algılaması](#7-nöronların-haberleşmesi-ve-beynin-veriyi-algılaması)
-8. [📘 Ek: Temel YZ Kavramları (PDF 1 Özeti)](#8-ek-temel-yz-kavramları-pdf-1-özeti)
-9. [🔗 Konular Arası Bağlantılar (Büyük Resim)](#9-konular-arası-bağlantılar-büyük-resim)
-10. [📝 Sınav Öncesi Hızlı Tekrar](#10-sınav-öncesi-hızlı-tekrar)
-11. [❓ Olası Sınav Soruları ve Cevapları](#11-olası-sınav-soruları-ve-cevapları)
+8. [📘 Yapay Zekâya Giriş](#8-yapay-zekâya-giriş)
+9. [🌫️ Bulanık Mantık (Fuzzy Logic)](#9-bulanık-mantık-fuzzy-logic)
+10. [🧬 Genetik Algoritma](#10-genetik-algoritma-genetic-algorithm)
+11. [📈 Veri Bilimi (Data Science)](#11-veri-bilimi-data-science)
+12. [🔗 Konular Arası Bağlantılar (Büyük Resim)](#12-konular-arası-bağlantılar-büyük-resim)
+13. [📝 Sınav Öncesi Hızlı Tekrar](#13-sınav-öncesi-hızlı-tekrar)
+14. [❓ Olası Sınav Soruları ve Cevapları](#14-olası-sınav-soruları-ve-cevapları)
 
 ---
 
@@ -253,7 +256,7 @@ Aşağıdaki görsel, gerçek bir ACO programının 25 şehirli bir problemdeki 
 | **Parçacık Sürü Optimizasyonu (PSO)** | Kuş ve balık sürüleri | Kennedy & Eberhart, 1995 |
 | **Yapay Arı Kolonisi (ABC)** | Bal arılarının yiyecek arama davranışı | **Derviş Karaboğa** (Erciyes Üniversitesi), 2005 |
 | **Gri Kurt Optimizasyonu (GWO)** | Kurt sürüsünün av hiyerarşisi | Mirjalili, 2014 |
-| **Genetik Algoritma** (*sürü değil, evrimsel*) | Doğal seçilim, çaprazlama, mutasyon | Holland, 1970'ler |
+| **Genetik Algoritma** (*sürü değil, evrimsel* — bkz. [Bölüm 10](#10-genetik-algoritma-genetic-algorithm)) | Doğal seçilim, çaprazlama, mutasyon | Holland, 1970'ler |
 
 ---
 
@@ -430,7 +433,7 @@ Sönük bir ateşböceği, kendinden **daha parlak** bir ateşböceği gördüğ
 Gerçek dünyada bilgi kesin değildir ("muhtemelen grip"). Uzman sistemlerin yöntemleri:
 
 - **Güven faktörü** (*Certainty Factor — CF*, MYCIN): −1 (kesin yanlış) ile +1 (kesin doğru) arası değer. *"EĞER ateş VE öksürük İSE grip (CF = 0.7)"*
-- **Bulanık mantık** (*fuzzy logic*): "yüksek ateş" gibi keskin olmayan kavramlar, 0–1 arası üyelik derecesi
+- **Bulanık mantık** (*fuzzy logic*): "yüksek ateş" gibi keskin olmayan kavramlar, 0–1 arası üyelik derecesi (bkz. [Bölüm 9](#9-bulanık-mantık-fuzzy-logic))
 - **Bayes olasılığı**: Koşullu olasılık ile güncelleme
 
 ## 3.7 Avantajlar ve Dezavantajlar
@@ -628,6 +631,8 @@ Gerçek dünyada olgular ve kurallar **%100 kesin değildir** ("muhtemelen grip"
 | Eşikte ani sıçrama (24.9 °C → fan kapalı, 25 °C → tam açık) | **Yumuşak**, insan gibi geçiş |
 
 > 📝 **Mamdani ↔ Sugeno:** Mamdani'de kural çıktıları da bulanık kümedir (okunabilir, sezgisel). **Sugeno**'da kural çıktıları **sabit sayı veya fonksiyondur** → hesaplaması hızlı, kontrol sistemlerinde yaygın.
+>
+> ➡️ Üyelik fonksiyonları, küme işlemleri, durulaştırma yöntemleri ve uygulamalar için **[Bölüm 9](#9-bulanık-mantık-fuzzy-logic)**'a bak.
 
 ## 4.7 Makine Öğrenmesinde "Çıkarım": Eğitim vs Çıkarım
 
@@ -964,6 +969,53 @@ ML yöntemlerinin çoğunda veri önce **sayıya çevrilir:**
 - **Neden "naif"?** Sınıf bilindiğinde özelliklerin birbirinden **bağımsız** olduğunu varsayar (ör. spam e-postada "bedava" ve "kazandınız" kelimelerinin birbirinden bağımsız geçtiğini). Gerçekte genelde doğru değildir ama yöntem **yine de çok iyi çalışır.**
 - **Sıfır frekans problemi:** Eğitimde bir özellik değeri bir sınıfla **hiç** görülmemişse o sınıfın olasılığı tamamen sıfırlanır. PDF'teki piknik verisinde "yağmurlu + Evet" hiç görülmediği için yağmurlu bir günde "Evet" ihtimali hiç kalmaz. **Çözüm: Laplace düzeltmesi** — her sayıma 1 eklenir.
 
+### Karar Ağacında Dikkat Edilecekler
+
+- **Kök, iç düğüm, yaprak:** Kökte en ayırt edici özellik sorulur, iç düğümlerde sorular devam eder, **yaprakta karar** bulunur.
+- **Bölme ölçütleri:** ID3 → **bilgi kazancı** · C4.5 → **kazanç oranı** · CART → **Gini safsızlığı** (hem sınıflandırma hem regresyon yapar, her düğümü ikiye böler).
+- **Budama** (*pruning*): **Ön budama** ağaç büyürken durdurur (en fazla derinlik, yapraktaki en az örnek sayısı); **son budama** ağacı tam büyütüp işe yaramayan dalları keser. İkisi de **aşırı öğrenmeyi** azaltır.
+- **Kararsızdır:** Eğitim verisi biraz değişince bambaşka bir ağaç çıkabilir → bu zayıflığın çözümü **Random Forest**'tır.
+
+### SVM'de Dikkat Edilecekler
+
+- **Marjin**, sınır ile en yakın örnekler arasındaki boşluktur; SVM bu boşluğu **en geniş** yapan sınırı seçer. Sınırı sadece **destek vektörleri** belirler, diğer noktalar silinse sonuç değişmez.
+- **Sert marjin** hiç hataya izin vermez (gürültüde bozulur); **yumuşak marjin** birkaç hataya göz yumar. Bu hoşgörüyü **C** ayarlar: **büyük C** → hataya tahammül az, aşırı öğrenme riski; **küçük C** → geniş marjin, daha basit model.
+- **Çekirdek hilesi:** Düzlemde ayrılamayan veri, daha yüksek boyutta bir düzlemle ayrılabilir. Yaygın çekirdekler: **doğrusal, polinom, RBF (Gauss)**.
+- Uzaklığa dayandığı için **normalizasyon** ister.
+
+### Topluluk Öğrenmesi (Ensemble): Bagging ↔ Boosting ↔ Stacking
+
+> **Ana fikir: "Bir bilenden çok, birçok kişinin ortak kararı."** Tek güçlü model yerine birden fazla model birleştirilir.
+
+![Topluluk öğrenmesi](images/topluluk_ogrenmesi.png)
+
+| | **Bagging** | **Boosting** | **Stacking** |
+|---|---|---|---|
+| Modeller | **Paralel**, birbirinden bağımsız | **Sırayla**, her biri öncekinin **hatasına** odaklanır | **Farklı türde** modeller yan yana |
+| Birleştirme | Oylama / ortalama | Ağırlıklı toplam | Bir **üst model** nihai kararı öğrenir |
+| Neyi azaltır? | **Varyansı** (aşırı öğrenme) | **Yanlılığı** (eksik öğrenme) | İkisini de azaltabilir |
+| Riski | Daha az yorumlanabilir | Gürültüye duyarlı, fazla turda **aşırı öğrenir** | Karmaşık, eğitimi uzun |
+| Örnek | **Random Forest** (Breiman, 2001) | **AdaBoost** (Freund & Schapire), **Gradient Boosting**, **XGBoost** (2016), LightGBM, CatBoost | SVM + ağaç + YSA → lojistik regresyon |
+
+![Tek ağaç ve topluluklar](images/agac_vs_orman.png)
+
+*Aynı gürültülü veride gerçek sonuçlar: tek ağaç gürültüyü ezberleyip ince şeritler çiziyor (%86); Random Forest ve Gradient Boosting daha düzgün sınırlarla ~%90'a çıkıyor.*
+
+> 🎯 **Random Forest neden "random"?** İki yerde rastgelelik vardır: her ağaç **rastgele örneklerle** eğitilir (*bootstrap*) ve her bölmede **rastgele seçilmiş özelliklere** bakılır. Böylece ağaçlar birbirine benzemez, hataları birbirini götürür.
+
+### Regresyon Algoritmaları
+
+| Algoritma | Nasıl çalışır? | Ne zaman? |
+|---|---|---|
+| **Doğrusal regresyon** | Noktalara toplam hatası en küçük **doğruyu** uydurur (*en küçük kareler*) | İlişki doğrusalsa; katsayıları yorumlamak istiyorsan |
+| **Çoklu regresyon** | Birden fazla girişle tahmin (m² + oda + kat → ev fiyatı) | Sonucu birçok etken belirliyorsa |
+| **Polinom regresyon** | Doğru yerine **eğri** uydurur | İlişki eğriselse; derece büyürse **aşırı öğrenir** |
+| **Ridge (L2)** | Katsayıları **küçültür** ama sıfırlamaz | Özellikler birbiriyle ilişkiliyse |
+| **Lasso (L1)** | Gereksiz katsayıları **tam sıfır** yapar → **özellik seçimi** de yapmış olur | Çok sayıda gereksiz özellik varsa |
+| **Ağaç / RF / Boosting regresyon** | Yapraktaki değerlerin ortalamasını tahmin eder | Karmaşık, doğrusal olmayan tablo verisi |
+
+> 💡 **Düzenlileştirme** (*regularization*): Modele "karmaşıklaşma cezası" vermektir. Model hem hatayı hem karmaşıklığı düşürmeye zorlanır → **aşırı öğrenme azalır**. L1 (Lasso), L2 (Ridge), sinir ağlarında **dropout** ve **erken durdurma** bu ailedendir.
+
 ### "Neden bu kadar çok algoritma var?" (PDF)
 
 > **Her veri kümesinde mükemmel çalışan tek bir yöntem yoktur.** (*No Free Lunch* teoremi)
@@ -994,10 +1046,30 @@ ML yöntemlerinin çoğunda veri önce **sayıya çevrilir:**
 3. Merkezleri **kümedeki örneklerin ortalamasına** taşı
 4. Küme değiştiren örnek kalmayana kadar 2–3'ü tekrarla
 
+### K-Means'te Dikkat Edilecekler
+
+- **K nasıl seçilir?** **Dirsek yöntemi** (*elbow*): K arttıkça küme içi dağılım azalır; azalmanın **yavaşladığı kırılma noktası** seçilir. **Siluet skoru:** her örnek kendi kümesine ne kadar yakın, komşu kümeye ne kadar uzak? 1'e yakınsa iyi.
+- **Başlangıca duyarlıdır:** Kötü başlangıç merkezleri kötü sonuç verir → **K-means++** (merkezleri birbirinden uzak başlatır) veya birkaç kez çalıştırıp en iyisini almak.
+- **Zayıf yanları:** Yuvarlak ve benzer büyüklükte kümeler varsayar, **aykırı değerlerden** etkilenir, K'yı baştan ister.
+
 ### SOM (Kendi Kendini Düzenleyen Haritalar — Kohonen)
 
 - K-means'te merkezler arasında ilişki yoktur; **SOM'da merkezler 1 veya 2 boyutlu bir dizide komşudur.**
 - K-means'te **sadece kazanan** merkez güncellenir; SOM'da kazanan nöronun **komşuları da** güncellenir (yakın komşu daha çok hareket eder).
+
+### Hiyerarşik Kümeleme ve DBSCAN
+
+![Kümeleme karşılaştırması](images/kumeleme_karsilastirma.png)
+
+| | **K-Means** | **Hiyerarşik** | **DBSCAN** (Ester ve ark., 1996) |
+|---|---|---|---|
+| Fikir | En yakın **merkeze** ata | En yakın iki kümeyi **birleştire birleştire** ağaç (**dendrogram**) kur | **Yoğun** bölgeler küme, seyrek noktalar **gürültü** |
+| K baştan gerekli mi? | ✅ Evet | ❌ Hayır — ağaç istenen yükseklikten **kesilir** | ❌ Hayır — yarıçap ve en az komşu sayısı verilir |
+| Küme şekli | Yuvarlak | Bağlantı türüne göre değişir | **Her şekil** (hilal, halka) |
+| Aykırı değer | Zorla bir kümeye atar | Zorla atar | **Gürültü** olarak ayırır |
+| Zayıf yanı | Şekil ve aykırı değer | Büyük veride **yavaş** | Kümelerin yoğunlukları farklıysa zorlanır |
+
+- **Birleştirici** (*agglomerative*): Her örnek tek başına başlar, aşağıdan yukarı birleşir. **Bölücü** (*divisive*): Tek kümeden başlanır, yukarıdan aşağı bölünür.
 
 ## 6.7 Model Doğrulama: Eğitim/Test, K-Fold, Aşırı Öğrenme
 
@@ -1179,6 +1251,60 @@ Sınıflandırmada sınıf, regresyonda **sayı** tahmin edildiği için farklı
 - **Dengesiz veri:** azınlık sınıfı çoğaltma / çoğunluğu azaltma, doğru ölçüt (F1, AUC) seçme
 
 > 💬 *"Çöp girer, çöp çıkar"* (*garbage in, garbage out*): En iyi algoritma bile kötü veriden iyi model çıkaramaz.
+
+## 6.13 Birliktelik Kuralları: Apriori
+
+**Soru: "Hangi ürünler birlikte alınıyor?"** (*sepet analizi*) — Apriori, Agrawal & Srikant, 1994.
+
+| Ölçüt | Sorduğu soru | Örnek: ekmek → peynir |
+|---|---|---|
+| **Destek** (*support*) | Bu ikili tüm alışverişlerin ne kadarında **birlikte** geçiyor? | Tüm fişlerin ne kadarında ikisi de var? |
+| **Güven** (*confidence*) | İlkini alanların ne kadarı ikincisini de alıyor? | Ekmek alanların ne kadarı peynir de almış? |
+| **Kaldıraç** (*lift*) | Bu birliktelik **tesadüften** ne kadar fazla? | 1'den büyükse gerçekten ilişkili, 1 ise ilişkisiz, 1'den küçükse birbirini **iter** |
+
+> 🔑 **Apriori ilkesi:** *Bir ürün kümesi sık geçiyorsa bütün alt kümeleri de sık geçer.* Tersi daha kullanışlı: Tek başına **nadir** olan bir ürünü içeren hiçbir küme sık olamaz → hiç denenmeden **elenir**. Algoritmanın hızı buradan gelir.
+>
+> ⚠️ **Yüksek güven tek başına yetmez:** Herkes zaten su alıyorsa "çikolata → su" kuralının güveni yüksek çıkar ama hiçbir şey anlatmaz. Bunu **kaldıraç** yakalar.
+
+## 6.14 Pekiştirmeli Öğrenme (Reinforcement Learning)
+
+> Bir **ajan**, ortamda **deneme–yanılma** yaparak **uzun vadeli toplam ödülünü** en üst düzeye çıkaran davranışı öğrenir. Doğru cevap verilmez, sadece **ödül / ceza** gelir. (Köpeğe ödülle numara öğretmek gibi.)
+
+| Kavram | Anlamı | Labirentteki robot |
+|---|---|---|
+| **Ajan** | Karar veren | Robot |
+| **Ortam** | Ajanın içinde bulunduğu dünya | Labirent |
+| **Durum** (*state*) | O anki vaziyet | Bulunduğu kare |
+| **Eylem** (*action*) | Yapabileceği şey | Yukarı / aşağı / sol / sağ |
+| **Ödül** (*reward*) | Anlık geri bildirim | Hedef: büyük ödül, çukur: ceza, her adım: küçük ceza |
+| **Politika** (*policy*) | Hangi durumda ne yapılacağı | Her karedeki ok |
+| **Değer** (*value*) | O durumdan beklenen **uzun vadeli** ödül | Hedefe yakın kare daha değerli |
+
+![Pekiştirmeli öğrenme](images/pekistirmeli_ogrenme.png)
+
+*Gerçek bir Q-öğrenme çalışması: ajan başta çukurlara düşüyor; yüzlerce denemeden sonra çukurlardan kaçıp en kısa yoldan hedefe gidiyor.*
+
+- **Q-öğrenme** (*Watkins, 1989*): Her **durum–eylem çifti** için "bu ne kadar iyi?" puanını bir **Q tablosunda** tutar, her denemede tabloyu düzeltir. Durum sayısı çok büyükse tablo yerine **sinir ağı** kullanılır → **Derin Q Ağı (DQN)**, Atari oyunları.
+- **Keşif ↔ sömürü ikilemi:** Bildiğin iyi yolu mu kullanacaksın, yeni yol mu deneyeceksin? **ε-açgözlü** (*epsilon-greedy*): çoğunlukla en iyi eylem, **ara sıra rastgele** eylem. (ACO'daki dengenin aynısı → Bölüm 1.7)
+- **İndirim faktörü** (*gamma*): Gelecekteki ödülün bugün ne kadar önemsendiği. Küçükse ajan **sabırsız**, büyükse **ileri görüşlü** olur.
+- **Uygulamalar:** AlphaGo, robot yürütme, otonom sürüş, trafik ışığı kontrolü, öneri sistemleri, LLM'lerin insan geri bildirimiyle eğitilmesi (**RLHF**).
+
+## 6.15 Hangi Algoritmayı Seçmeliyim?
+
+| Durum | İlk denenecek | Neden? |
+|---|---|---|
+| Kararı **açıklamak** zorundayım (kredi, sağlık) | Karar ağacı, lojistik regresyon | Kurallar / katsayılar okunur |
+| **Tablo** verisi, en yüksek başarı | Random Forest, XGBoost | Tablo verisinde genelde en güçlüler |
+| **Görüntü, ses, metin** | Derin öğrenme (CNN, Transformer) | Özellikleri kendisi öğrenir |
+| Veri **az**, özellik çok | SVM, Naive Bayes | Az örnekle iyi çalışır |
+| **Metin** sınıflandırma, hızlı başlangıç | Naive Bayes | Çok hızlı, güçlü temel çizgi |
+| Etiket **yok**, grup arıyorum | K-means; şekil düzensizse DBSCAN | Denetimsiz |
+| **Birlikte alınan** ürünler | Apriori | Birliktelik kuralları |
+| Ardışık **karar verme** | Pekiştirmeli öğrenme | Ödülle öğrenir |
+
+**Tipik bir ML projesinin sırası:** problemi tanımla → veriyi hazırla → **basit bir temel model** (*baseline*) kur → birkaç algoritmayı çapraz doğrulamayla karşılaştır → hiperparametreleri ayarla → test kümesinde **bir kez** ölç → yayına al ve izle.
+
+> 🆚 **Parametre ↔ Hiperparametre** (sık sorulur): **Parametreyi model öğrenir** (sinir ağının ağırlıkları, regresyon katsayıları). **Hiperparametreyi sen seçersin** (KNN'de K, ağaç derinliği, öğrenme oranı). Seçmek için: **ızgara arama** (*grid search* — tüm kombinasyonlar), **rastgele arama**, Bayes optimizasyonu, hatta **genetik algoritma** (Bölüm 10).
 
 ---
 
@@ -1402,17 +1528,62 @@ Beynin ateşleme (spike) tabanlı çalışmasını taklit eden modellere **Spiki
 
 ---
 
-# 8. Ek: Temel YZ Kavramları (PDF 1 Özeti)
+# 8. Yapay Zekâya Giriş
 
-**Yapay Zekâ:** Bilgisayar sistemlerinin **insan zekâsını taklit ederek** öğrenme, problem çözme, karar verme, dil anlama gibi görevleri yerine getirme yeteneği.
+## 8.1 Yapay Zekâ Nedir?
+
+> **Yapay Zekâ:** Bilgisayar sistemlerinin **insan zekâsını taklit ederek** öğrenme, problem çözme, karar verme, dil anlama gibi görevleri yerine getirme yeteneği. (PDF 1)
+>
+> *John McCarthy* ("yapay zekâ" teriminin isim babası): Akıllı makineler yapma **bilimi ve mühendisliğidir**.
+
+**YZ'ye dört farklı bakış** (Russell & Norvig):
+
+| | **İnsan gibi** | **Rasyonel (akılcı)** |
+|---|---|---|
+| **Düşünmek** | İnsanın düşünme biçimini modellemek → **bilişsel bilim** | Doğru akıl yürütme kuralları → **mantık** |
+| **Davranmak** | İnsandan ayırt edilememek → **Turing Testi** | En iyi sonucu verecek eylemi yapmak → **rasyonel ajan** (günümüzün baskın yaklaşımı) |
+
+### Turing Testi ve Çin Odası
+
+- **Turing Testi** (*Alan Turing, 1950* — "taklit oyunu"): Sorgulayıcı, yazışarak konuştuğu tarafın insan mı makine mi olduğunu **ayırt edemezse** makine testi geçer. Ölçülen şey **davranıştır**, bilinç değil.
+- **Çin Odası** (*John Searle, 1980*): Çince bilmeyen biri, elindeki kural kitabına bakarak Çince sorulara kusursuz cevap verir. Dışarıdan Çince biliyor görünür ama **hiçbir şey anlamaz** → sembolleri işlemek **anlamak** değildir. Turing Testi'ne en ünlü itirazdır.
+
+> 🆚 **Zayıf YZ ↔ Güçlü YZ:** Zayıf YZ *"makine zekiymiş gibi **davranabilir**"* der; güçlü YZ *"makine gerçekten **düşünebilir**, zihni olabilir"* der. Çin Odası **güçlü** YZ iddiasına karşıdır.
+
+## 8.2 YZ ⊃ Makine Öğrenmesi ⊃ Derin Öğrenme
+
+![YZ, ML, DL ilişkisi](images/yz_ic_ice.png)
+
+| | **Yapay Zekâ** | **Makine Öğrenmesi** | **Derin Öğrenme** |
+|---|---|---|---|
+| Kapsam | En geniş: akıllı davranan her sistem | YZ'nin **veriden öğrenen** dalı | ML'nin **çok katmanlı sinir ağı** kullanan dalı |
+| Kuralları kim yazar? | İnsan da yazabilir (uzman sistem) | Veriden öğrenilir | Veriden öğrenilir |
+| Özellikler | — | Genelde **insan** seçer | Ağ **kendisi** çıkarır |
+| Veri ihtiyacı | Değişir | Orta | **Çok** (+ GPU) |
+| Örnek | Satranç programı, MYCIN | Spam filtresi | Yüz tanıma, ChatGPT |
+
+> 🎯 **Sınav cümlesi:** Her makine öğrenmesi yapay zekâdır ama **her yapay zekâ makine öğrenmesi değildir**: uzman sistemler, bulanık mantık ve arama algoritmaları öğrenmeden de "akıllı" davranır.
+
+**Klasik programlama ↔ Makine öğrenmesi:** Klasikte **veri + kural → cevap**; ML'de **veri + cevap → kural** (model).
+
+## 8.3 Tarihçe
+
+![YZ zaman çizelgesi](images/yz_zaman_cizelgesi.png)
 
 | Dönem | Olay |
 |---|---|
-| 1950'ler | **Dartmouth Konferansı** (1956) — "yapay zekâ" terimi ilk kez; **Turing Testi** |
-| 1960–70'ler | Büyük heyecan → beklenen başarı gelmeyince **"yapay zekâ kışı"** |
-| **1980'ler** | **Uzman sistemler** ile yeniden ilgi |
-| 1990'lar | İnternet → büyük veri → veri madenciliği |
-| 2000'ler+ | **Derin öğrenme** → görüntü tanıma, NLP'de sıçrama |
+| 1940'lar | McCulloch & Pitts **yapay nöron modeli** (1943) |
+| 1950'ler | **Turing Testi** (1950) · **Dartmouth Konferansı** (1956) — "yapay zekâ" adıyla alanın **doğuşu** · Perceptron (1958) |
+| 1960'lar | Büyük heyecan · ELIZA sohbet programı (1966) · ilk uzman sistem DENDRAL |
+| 1970'ler | Beklenen başarı gelmeyince **1. yapay zekâ kışı** · bu arada MYCIN geliştirildi |
+| **1980'ler** | **Uzman sistemler** ile yeniden ilgi · **geri yayılım** (1986) → on yılın sonunda **2. kış** (uzman sistemler pahalı ve kırılgan çıktı) |
+| 1990'lar | İnternet → büyük veri → veri madenciliği · **Deep Blue**, Kasparov'u yendi (1997) |
+| 2010'lar | **Derin öğrenme** patlaması → görüntü tanıma ve NLP'de sıçrama: **AlexNet** (2012) · **AlphaGo** (2016) · **Transformer** mimarisi (2017) |
+| 2020'ler | **ChatGPT** (2022) ile üretken YZ yaygınlaştı → **Agentic AI** (Bölüm 5) |
+
+> ❄️ **Yapay zekâ kışı** = Abartılı beklentiler karşılanmayınca **ilginin ve fonların kesildiği** dönem. **Derin öğrenme neden 2010'larda patladı?** Üç şey aynı anda hazır oldu: **büyük veri + GPU'lar + daha iyi algoritmalar**.
+
+## 8.4 YZ Türleri ve Seviyeleri
 
 | Türler (kapasiteye göre) | Seviyeler (işlevselliğe göre) |
 |---|---|
@@ -1421,15 +1592,540 @@ Beynin ateşleme (spike) tabanlı çalışmasını taklit eden modellere **Spiki
 | **Süper YZ** — insanı aşan; tamamen teorik | **Zihin teorisi** — duyguları/niyetleri anlar; henüz yok |
 | | **Öz bilinçli** — kendi bilinci var; bilim kurgu |
 
-**Temel bileşenler:** Makine öğrenmesi · Derin öğrenme · Bilişsel hesaplama (IBM Watson) · Görüntü işleme · Doğal dil işleme · Yapay sinir ağları
+## 8.5 Alt Alanlar ve Uygulamalar
 
-**Öğrenme yöntemleri:** Denetimli · Denetimsiz · Pekiştirmeli
+**Temel bileşenler (PDF):** Makine öğrenmesi · Derin öğrenme · Bilişsel hesaplama (IBM Watson) · Görüntü işleme · Doğal dil işleme · Yapay sinir ağları
 
-**Dezavantajlar (etik):** İş kaybı · önyargı ve ayrımcılık · gizlilik · **sorumluluk** (otonom araç kazasında kim sorumlu?) · şeffaflık eksikliği (kara kutu) · yüksek maliyet · bağımlılık
+**Öğrenme yöntemleri (PDF):** Denetimli · Denetimsiz · Pekiştirmeli (ayrıntı: Bölüm 6)
+
+| Alt alan | Ne yapar? | Örnek |
+|---|---|---|
+| 🗣️ **Doğal dil işleme** (NLP) | İnsan dilini anlar ve üretir | Çeviri, sohbet robotu, duygu analizi |
+| 👁️ **Bilgisayarlı görü** | Görüntü ve videoyu yorumlar | Yüz tanıma, plaka okuma, tümör tespiti |
+| 🎙️ **Konuşma tanıma / sentezi** | Ses ↔ metin | Siri, altyazı oluşturma |
+| 🤖 **Robotik** | Fiziksel dünyada hareket | Fabrika kolu, İHA, robot süpürge |
+| 📚 **Uzman sistemler** | Uzman kurallarıyla karar | MYCIN (Bölüm 3) |
+| 🧭 **Arama ve planlama** | Hedefe giden yolu bulur | Navigasyon, oyun oynama |
+| 🌫️ **Bulanık mantık** | Belirsiz, sözel bilgiyle kontrol | Klima, metro freni (Bölüm 9) |
+| 🧬 **Evrimsel hesaplama / sürü zekâsı** | Doğadan esinlenen optimizasyon | GA (Bölüm 10), ACO (Bölüm 1) |
+
+> 💡 **Moravec paradoksu:** İnsana **zor** gelen (satranç, hesap) bilgisayara kolay; insana **kolay** gelen (yürümek, bir bardağı tutmak, yüz tanımak) bilgisayara çok zordur.
+
+## 8.6 Arama ile Problem Çözme
+
+Birçok YZ problemi **"başlangıçtan hedefe giden yolu bulma"** problemi olarak yazılır. Tanımlamak için gerekenler: **başlangıç durumu · eylemler · hedef testi · yol maliyeti**. Olası tüm durumların kümesine **durum uzayı** denir.
+
+| Algoritma | Nasıl arar? | En iyi yolu bulur mu? | Not |
+|---|---|---|---|
+| **Genişlik öncelikli** (BFS) | **Katman katman**, önce yakındakiler | ✅ Adım maliyetleri eşitse | **Kuyruk** (FIFO); çok **bellek** ister |
+| **Derinlik öncelikli** (DFS) | Bir dalda **sonuna kadar** iner, çıkmazda geri döner | ❌ | **Yığın** (LIFO); az bellek, sonsuz dalda kaybolabilir |
+| **Eşit maliyetli** (UCS / Dijkstra) | Şimdiye kadarki **en ucuz** yolu genişletir | ✅ | Hedefin yönünü bilmez |
+| **Açgözlü en iyi öncelikli** | Hedefe **en yakın görünene** gider | ❌ | Hızlı ama yanılabilir |
+| **A\*** ⭐ | **Gelinen maliyet + hedefe tahmini uzaklık** toplamı en küçük olana gider | ✅ Sezgisel **kabul edilebilirse** | Navigasyon ve oyunların klasiği |
+
+- **Kör (bilgisiz) arama:** Hedefin nerede olduğuna dair ipucu yok → BFS, DFS, UCS.
+- **Sezgisel (bilgili) arama:** Bir **sezgisel** (*heuristic*) ile hedefe uzaklık tahmin edilir → açgözlü, A\*.
+- **Kabul edilebilir sezgisel:** Gerçek uzaklığı **asla fazla tahmin etmez**. Örnek: haritada **kuş uçuşu mesafe** — gerçek yol bundan kısa olamaz.
+
+**Oyunlarda arama:** **Minimax** — "ben puanımı en yükseğe, rakibim en düşüğe çekecek" varsayımıyla hamle seçer. **Alfa–beta budama** — sonucu değiştirmeyeceği kesin olan dalları **hiç incelemez**; aynı cevabı çok daha hızlı bulur (Deep Blue).
+
+> 🔗 Durum uzayı tek tek aranamayacak kadar büyükse **meta-sezgiseller** (GA, ACO, ateşböceği) devreye girer.
+
+## 8.7 Etik ve Riskler
+
+**PDF'teki dezavantajlar:** İş kaybı · önyargı ve ayrımcılık · gizlilik · **sorumluluk** (otonom araç kazasında kim sorumlu?) · şeffaflık eksikliği (kara kutu) · yüksek maliyet · bağımlılık
+
+| Sorun | Neden olur? | Önlem |
+|---|---|---|
+| **Önyargı** (*bias*) | Model, verideki **geçmiş ayrımcılığı** öğrenir (ör. hep erkek işe alınmışsa kadınları eler) | Dengeli veri, adalet ölçütleri, denetim |
+| **Kara kutu** | Derin modelin kararı okunamaz | **Açıklanabilir YZ** (*XAI*), basit model seçmek |
+| **Gizlilik** | Kişisel verinin izinsiz kullanımı | KVKK / GDPR, anonimleştirme |
+| **Yanlış bilgi** | Halüsinasyon, *deepfake* | Kaynak gösterme, doğrulama, içerik etiketi |
+| **Sorumluluk** | Karar zinciri belirsiz | Kayıt tutma, insan denetimi |
+
+> ⚖️ **AB Yapay Zekâ Yasası** (*EU AI Act*, 2024) sistemleri **riske göre** sınıflandırır: kabul edilemez (yasak, ör. sosyal puanlama) · yüksek · sınırlı · asgari risk. Risk arttıkça yükümlülük artar.
 
 ---
 
-# 9. Konular Arası Bağlantılar (Büyük Resim)
+# 9. Bulanık Mantık (Fuzzy Logic)
+
+> ➡️ Mamdani çıkarımının klima örneği **[Bölüm 4.6 (c)](#c-bulanık-mantık-çıkarımı-mamdani)**'de. Bu bölüm konunun **tamamını** ele alır.
+
+## 9.1 Nedir?
+
+**Bulanık mantık**, bir önermenin sadece "doğru" veya "yanlış" değil, **0 ile 1 arasında bir derecede** doğru olabildiği mantıktır. İnsanın **"biraz", "oldukça", "çok"** gibi muğlak ifadelerini makinenin işleyebileceği hâle getirir.
+
+| Özellik | Açıklama |
+|---|---|
+| **Geliştiren** | **Lotfi A. Zadeh**, 1965, UC Berkeley — "Fuzzy Sets" makalesi (Bakü doğumlu) |
+| **Temel fikir** | Kümeye üyelik **var/yok** değil, **dereceli**dir |
+| **İlk denetleyici** | **Mamdani & Assilian**, 1975 — buhar makinesi kontrolü |
+| **Ünlü uygulama** | **Sendai metrosu**, Japonya, 1987 — yumuşak kalkış ve duruş |
+| **Ait olduğu alan** | **Esnek hesaplama** (*soft computing*): bulanık mantık + sinir ağları + evrimsel algoritmalar |
+
+![Keskin ve bulanık küme](images/bulanik_uyelik.png)
+
+*Klasik kümede 179 cm "kısa", 180 cm "uzun" olur — 1 cm'lik fark her şeyi değiştirir. Bulanık kümede ise boy arttıkça "uzunluk" derecesi yavaş yavaş artar.*
+
+## 9.2 🆚 Bulanıklık ≠ Olasılık (Sınavın Klasik Tuzağı!)
+
+| | **Bulanıklık** | **Olasılık** |
+|---|---|---|
+| Sorduğu soru | Olay **ne derece** gerçekleşti? | Olay **gerçekleşecek mi**? |
+| Belirsizliğin kaynağı | **Tanımın** muğlaklığı ("uzun" ne demek?) | **Rastlantı** — sonuç henüz belli değil |
+| Sonuç belli olunca | Belirsizlik **kalır**: boyu ölçtüm, 178 cm — hâlâ "biraz uzun" | Belirsizlik **biter**: zar atıldı, 4 geldi |
+| Örnek | "Bardak **0,7 derecede** dolu" | "Bardağın dolu olma **ihtimali** %70" |
+
+> 🧠 **Akılda kalan örnek:** Çölde susuz kaldın, iki şişe var. Birincinin "içilebilir su" kümesine **üyeliği 0,9** → biraz bulanık ama içilir su. İkincinin **içilebilir olma olasılığı 0,9** → 10 şişeden 1'i **zehir** olabilir. Hangisini içersin? 🙂
+
+## 9.3 Temel Kavramlar
+
+| Kavram | Anlamı | Örnek |
+|---|---|---|
+| **Evrensel küme** | Değişkenin alabileceği tüm değerler | Sıcaklık: 0–45 °C |
+| **Dilsel değişken** (*linguistic variable*) | Değeri **kelime** olan değişken | Sıcaklık |
+| **Dilsel terim** | Değişkenin sözel değerleri | Soğuk, ılık, sıcak |
+| **Üyelik fonksiyonu** (μ) | Her değere 0–1 arası üyelik derecesi veren eğri | 28 °C → çoğunlukla ılık |
+| **Üyelik derecesi** | O değerin kümeye ne kadar ait olduğu | 0 = hiç, 1 = tam |
+| **Destek** (*support*) | Üyeliği **0'dan büyük** olan bölge | "Ilık"a az da olsa giren tüm sıcaklıklar |
+| **Çekirdek** (*core*) | Üyeliği **tam 1** olan bölge | "Kesin ılık" bölge |
+| **Sınır bölgesi** | Üyeliği 0 ile 1 **arasında** kalan bölge | "Ilık sayılır" bölge |
+| **α-kesimi** | Üyeliği **en az α** olanlar → bulanık kümeyi keskin kümeye çevirir | "En az yarı yarıya ılık" değerler |
+| **Niteleyici** (*hedge*) | Terimi güçlendiren / zayıflatan söz | "**Çok** sıcak" (daraltır), "**biraz** sıcak" (genişletir) |
+
+**Üyelik fonksiyonu şekilleri:** **Üçgen** (en basit, en yaygın) · **Yamuk** (tepede düzlük: bir aralığın tamamı "tam üye") · **Gauss / çan** (yumuşak geçiş) · **Tekil** (*singleton*: tek noktada 1, başka yerde 0).
+
+> 💡 Bir değer **aynı anda birden fazla** kümeye üye olabilir (28 °C hem ılık hem biraz sıcak). Komşu kümelerin **örtüşmesi** istenen bir şeydir; örtüşme olmazsa yumuşak geçiş kaybolur ve sistem klasik mantığa döner.
+
+## 9.4 Bulanık Küme İşlemleri
+
+![Bulanık küme işlemleri](images/bulanik_islemler.png)
+
+| İşlem | Klasik mantıkta | Bulanıkta (Zadeh) | Örnek |
+|---|---|---|---|
+| **VE** (kesişim) | İkisi de doğruysa | Derecelerin **küçüğü** (min) | "Uzun **ve** zayıf": 0,8 ile 0,3 → **0,3** |
+| **VEYA** (birleşim) | Biri doğruysa | Derecelerin **büyüğü** (max) | "Uzun **veya** zayıf" → **0,8** |
+| **DEĞİL** (tümleyen) | Tersi | **1'e tamamlayan** değer | "Uzun **değil**" → **0,2** |
+
+> ⚠️ **Bulanık mantıkta bozulan iki klasik kural:**
+> - **Üçüncü hâlin imkânsızlığı** ("A veya A değil **her zaman** doğrudur") geçerli değil.
+> - **Çelişmezlik** ("A ve A değil **asla** birlikte olamaz") geçerli değil: Yarı dolu bardak **hem biraz dolu hem biraz dolu değildir.**
+>
+> De Morgan kuralları ise **geçerliliğini korur**.
+
+- **t-norm** = "VE" için kullanılabilecek işlemlerin genel adı (min, çarpım). **t-conorm (s-norm)** = "VEYA" için olanlar (max).
+
+## 9.5 Bulanık Sistemin Yapısı
+
+```text
+Keskin girdi ──► BULANIKLAŞTIRICI ──► ÇIKARIM MOTORU ──► DURULAŞTIRICI ──► Keskin çıktı
+ (28 °C)          (üyelik derecesi)         ▲               (tek sayı)       (fan hızı)
+                                            │
+                                     KURAL TABANI
+                              (EĞER sıcak VE nemli İSE hızlı)
+```
+
+| Bileşen | Görevi |
+|---|---|
+| **Bulanıklaştırıcı** (*fuzzifier*) | Sensörden gelen sayıyı üyelik derecelerine çevirir |
+| **Kural tabanı** | Uzmanın yazdığı **sözel EĞER–İSE** kuralları |
+| **Çıkarım motoru** | Kuralları **aynı anda ve kısmen** çalıştırıp sonuçları birleştirir |
+| **Durulaştırıcı** (*defuzzifier*) | Bulanık sonucu, motorun anlayacağı **tek sayıya** çevirir |
+
+**Kural tablosu** iki girişli sistemlerde matris olarak yazılır (sınavda "kural tabanını oluşturun" gelebilir):
+
+| Sıcaklık ↓ / Nem → | **Düşük** | **Normal** | **Yüksek** |
+|---|---|---|---|
+| **Soğuk** | Kapalı | Kapalı | Yavaş |
+| **Ilık** | Yavaş | Orta | Hızlı |
+| **Sıcak** | Orta | Hızlı | Hızlı |
+
+> 💡 **Kural patlaması:** Kural sayısı, giriş sayısı arttıkça **katlanarak** büyür. İki giriş × 3'er terim = 9 kural; 4 giriş olsa 81 kural gerekirdi.
+
+## 9.6 Durulaştırma Yöntemleri
+
+![Durulaştırma yöntemleri](images/bulanik_durulastirma.png)
+
+| Yöntem | Ne yapar? | Not |
+|---|---|---|
+| **Ağırlık merkezi** (*centroid*) ⭐ | Şeklin **denge noktasını** bulur | En yaygın; bütün kuralları hesaba katar, hesabı ağır |
+| **Alanı ikiye bölen** (*bisector*) | Alanı **eşit iki parçaya** ayıran nokta | Genelde centroid'e yakın |
+| **En büyüklerin ortası** (MOM) | En yüksek düzlüğün **ortası** | Hızlı; zayıf kuralları **görmezden gelir** |
+| **En büyüklerin ilki / sonu** (SOM / LOM) | En yüksek düzlüğün başı / sonu | Temkinli / cesur karar |
+| **Ağırlıklı ortalama** | Kural çıktılarının ateşleme gücüne göre ortalaması | **Sugeno** sistemlerinde kullanılır |
+
+## 9.7 Mamdani ↔ Sugeno
+
+| | **Mamdani** (1975) | **Sugeno** (Takagi–Sugeno, 1985) |
+|---|---|---|
+| Kural çıktısı | **Bulanık küme** ("fan **hızlı**") | **Sabit sayı** veya girdilerin **fonksiyonu** |
+| Durulaştırma | Ağırlık merkezi — yavaş | **Ağırlıklı ortalama** — hızlı |
+| Yorumlanabilirlik | ✅ Yüksek, insan diline yakın | Daha düşük |
+| Kullanım | Uzman bilgisi, karar destek | Kontrol, optimizasyon, **veriden öğrenen** sistemler (ANFIS) |
+
+## 9.8 Simülasyon: Klasik Termostat ↔ Bulanık Denetleyici
+
+![Bulanık kontrol simülasyonu](images/bulanik_kontrol.png)
+
+- **Aç–kapa termostat** ya tam güç ya sıfır çalışır → sıcaklık hedefin etrafında sürekli **salınır**, ısıtıcı durmadan açılıp kapanır.
+- **Bulanık denetleyici** "biraz soğuk **ve** hızla ısınıyor → gücü azalt" gibi kurallarla gücü **kademeli** ayarlar → sıcaklık hedefe **yumuşakça** oturur. Dışarısı aniden soğuyunca gücü artırıp yeni duruma uyum sağlar.
+
+## 9.9 Uygulama Alanları, Avantajlar, Dezavantajlar
+
+| Alan | Örnek |
+|---|---|
+| 🏠 **Beyaz eşya** | Çamaşır makinesi (kirlilik + yük → su ve süre), klima, pirinç pişirici |
+| 🚇 **Ulaşım** | Sendai metrosu, ABS fren, otomatik vites, hız sabitleyici |
+| 📷 **Görüntü** | Kamera otomatik odaklama, titreşim önleme |
+| 🏭 **Endüstri** | Çimento fırını, asansör grup kontrolü |
+| 🏥 **Tıp** | Teşhis desteği, anestezi derinliği kontrolü |
+| 💰 **Finans** | Kredi riski, yatırım kararı |
+
+| ✅ Avantajlar | ❌ Dezavantajlar |
+|---|---|
+| **Matematiksel model gerektirmez**, uzman bilgisi yeter | **Öğrenemez** — kuralları insan yazar |
+| İnsan diline yakın, **anlaşılır** kurallar | Üyelik fonksiyonu seçimi **öznel**, deneme–yanılma ister |
+| **Yumuşak** kontrol, ani sıçrama yok | Giriş artınca **kural patlaması** |
+| Gürültülü, eksik veriye dayanıklı | **Kararlılığını** ispatlamak zor |
+| Ucuz donanımda çalışır | Kesin sonuç isteyen problemlere uygun değil |
+
+> 🔗 **Hibrit sistemler zayıflığı kapatır:** **Nöro-bulanık** (ANFIS, *Jang, 1993*) — üyelik fonksiyonlarını **sinir ağı** öğrenir. **Genetik-bulanık** — kuralları ve üyelik fonksiyonlarını **genetik algoritma** ayarlar.
+
+---
+
+# 10. Genetik Algoritma (Genetic Algorithm)
+
+## 10.1 Nedir?
+
+**Genetik Algoritma (GA)**, **Darwin'in doğal seçilim** ilkesinden ("en uygun olan hayatta kalır") ve genetikten esinlenmiş, **popülasyon tabanlı** bir **meta-sezgisel optimizasyon** algoritmasıdır.
+
+| Özellik | Açıklama |
+|---|---|
+| **Geliştiren** | **John Holland**, Michigan Üniversitesi — *Adaptation in Natural and Artificial Systems*, **1975** |
+| **Yaygınlaştıran** | Öğrencisi **David Goldberg**, 1989 kitabı |
+| **Ait olduğu alan** | **Evrimsel hesaplama** (*evolutionary computation*) — sürü zekâsı **değil!** |
+| **Problem tipi** | Hem **ayrık** hem **sürekli**; arama uzayı büyük, türevi alınamayan, karmaşık problemler |
+| **Temel fikir** | Rastgele çözümler üret → iyileri seç → çaprazla → biraz mutasyona uğrat → nesiller boyunca çözümler **evrimleşir** |
+
+## 10.2 Doğa ↔ Algoritma
+
+| Biyoloji | GA'daki karşılığı | Örnek: sınav programı hazırlama |
+|---|---|---|
+| **Birey / kromozom** | Bir **aday çözüm** | Komple bir sınav programı |
+| **Gen** | Çözümün bir parçası | Tek bir sınavın gün ve salonu |
+| **Alel** | Genin aldığı değer | "Salı 10.00, B-204" |
+| **Popülasyon** | Aday çözümler kümesi | 100 farklı program |
+| **Uygunluk** (*fitness*) | Çözümün kalitesi | Çakışma ne kadar azsa puan o kadar yüksek |
+| **Seçilim** | İyilerin ebeveyn olması | Az çakışmalı programlar seçilir |
+| **Çaprazlama** | İki çözümün parçalarını birleştirmek | Birinin ilk haftası + diğerinin ikinci haftası |
+| **Mutasyon** | Küçük rastgele değişiklik | Bir sınavı rastgele başka güne almak |
+| **Nesil** | Bir iterasyon | Her tur yeni 100 program |
+| **Genotip ↔ Fenotip** | Kodlanmış hâl ↔ gerçek çözüm | Sayı dizisi ↔ duvara asılan program |
+
+## 10.3 Algoritmanın Adımları
+
+![Genetik algoritma akış şeması](images/ga_akis_semasi.png)
+
+```text
+1. Problemi KODLA (kromozom yapısı) ve uygunluk fonksiyonunu tanımla
+2. RASTGELE başlangıç popülasyonu üret
+3. Her bireyin UYGUNLUĞUNU hesapla
+4. TEKRARLA (durma kriteri sağlanana kadar):
+     a. SEÇİLİM: iyi bireyler daha yüksek olasılıkla ebeveyn olur
+     b. ÇAPRAZLAMA: ebeveyn çiftlerinin genleri karıştırılır → çocuklar
+     c. MUTASYON: çocukların birkaç geni düşük olasılıkla değiştirilir
+     d. ELİTİZM: en iyi birey(ler) aynen yeni nesle aktarılır
+     e. Yeni neslin uygunluğunu hesapla
+5. Bulunan en iyi bireyi döndür
+```
+
+**Durma kriterleri:** maksimum nesil sayısı · hedeflenen uygunluğa ulaşmak · belirli sayıda nesil boyunca **iyileşme olmaması** · süre sınırı · popülasyonun **birbirinin aynısı** hâline gelmesi.
+
+## 10.4 Kodlama (Kromozomun Temsili)
+
+GA'nın **ilk ve en kritik** tasarım kararıdır.
+
+| Kodlama | Kromozom neye benzer? | Uygun problem |
+|---|---|---|
+| **İkili** (*binary*) — klasik | `1 0 1 1 0 0 1 0` | Seç / seçme: sırt çantası, **özellik seçimi** |
+| **Permütasyon** | `C A E B D` | **Sıralama**: TSP, iş çizelgeleme |
+| **Gerçek değerli** | `2.4  0.7  5.1` | Sürekli parametreler, sinir ağı ağırlıkları |
+| **Ağaç** | Bir formül ya da program ağacı | **Genetik programlama** (Koza, 1992) |
+
+> 🎯 **Uygunluk fonksiyonu** GA'nın problemi tanıdığı **tek** yerdir: algoritma problemin ne olduğunu bilmez, sadece "bu çözüm kaç puan?" sorusunun cevabını görür. Yanlış tasarlanırsa GA **yanlış şeyi** mükemmel biçimde optimize eder. Kısıtları ihlal eden çözümlere **ceza puanı** verilir.
+
+## 10.5 Seçilim Yöntemleri
+
+| Yöntem | Nasıl çalışır? | Artı / Eksi |
+|---|---|---|
+| **Rulet tekerleği** | Uygunluğu yüksek olanın **dilimi büyük**; tekerlek çevrilir | Basit; bir "süper birey" tekerleği ele geçirirse **erken yakınsama** |
+| **Turnuva** ⭐ | Rastgele birkaç birey seçilir, **en iyisi** kazanır | En yaygın; hızlı. Turnuva büyüdükçe **seçilim baskısı** artar |
+| **Sıralama** (*rank*) | Olasılık puana değil **sıraya** göre verilir | Süper birey sorununu çözer; biraz yavaş |
+| **Elitizm** | En iyi birey(ler) **değişmeden** aktarılır | En iyi çözüm **asla kaybolmaz**; fazlası çeşitliliği öldürür |
+
+> ⚖️ **Seçilim baskısı:** İyilerin ne kadar kayırıldığıdır. Çok **yüksek** → çeşitlilik hızla biter, **yerel optimuma** takılır. Çok **düşük** → rastgele aramaya döner.
+>
+> ❓ **Kötü bireylere neden şans verilir?** Kötü bir çözüm, iyi çözümde bulunmayan **değerli bir gen** taşıyabilir; tamamen elenirse o gen sonsuza kadar kaybolur.
+
+## 10.6 Çaprazlama ve Mutasyon
+
+![Çaprazlama ve mutasyon](images/ga_operatorler.png)
+
+| | **Çaprazlama** (*crossover*) | **Mutasyon** |
+|---|---|---|
+| Ne yapar? | **İki ebeveynin** genlerini karıştırır | **Tek bireyin** genini rastgele değiştirir |
+| Görevi | Ağırlıklı **sömürü** — var olan iyi parçaları **birleştirir** | **Keşif** — popülasyonda **hiç olmayan** geni getirir |
+| Tipik oran | **Yüksek** (%60 – 95) | **Düşük** (%0,1 – 5) |
+| Olmazsa? | Bireyler bilgi paylaşamaz, arama yavaşlar | Kaybolan gen **geri gelemez** → erken yakınsama |
+| Türleri | Tek noktalı, çift noktalı, tek biçimli (*uniform*), aritmetik | Bit çevirme, **yer değiştirme** (*swap*), ters çevirme, Gauss gürültüsü |
+
+> ⚠️ **TSP'de normal çaprazlama kullanılamaz!** `A B | C D E` ile `C A | E B D` ortadan birleştirilirse `A B E B D` çıkar: **B iki kez**, **C hiç yok** → geçersiz tur. Çözüm: permütasyona özel operatörler — **sıralı çaprazlama (OX)**, **kısmi eşlemeli (PMX)** — ve mutasyon olarak **iki şehrin yerini değiştirmek**.
+
+## 10.7 Parametrelerin Etkisi
+
+| Parametre | Çok küçükse | Çok büyükse | Tipik değer |
+|---|---|---|---|
+| **Popülasyon büyüklüğü** | Çeşitlilik az → erken yakınsama | Her nesil **yavaş** | 50 – 200 |
+| **Çaprazlama oranı** | Yeni birleşim az, yavaş ilerler | İyi bireyler sık bozulur (elitizm korur) | 0.6 – 0.95 |
+| **Mutasyon oranı** | Kaybolan genler geri gelmez → takılma | **Rastgele aramaya** döner | 0.001 – 0.05 |
+| **Elit sayısı** | En iyi çözüm kaybolabilir | Çeşitlilik ölür | 1 – birkaç birey |
+
+![Yakınsama ve mutasyon etkisi](images/ga_yakinsama.png)
+
+*Sağdaki grafik gerçek bir deney: 12 bireylik küçük bir popülasyon 200'er kez çalıştırıldı. Mutasyon **yokken** 60. nesilde çalıştırmaların sadece **%37**'si en yüksek tepeyi buldu, **düşük mutasyonla** bu oran **%88**'e çıktı, **aşırı mutasyonda** ise popülasyon hiç gelişmedi.*
+
+## 10.8 Simülasyon: Üç Tepeli Bir Fonksiyon
+
+![Genetik algoritma simülasyonu](images/ga_simulasyon.png)
+
+*30 bireylik gerçek bir çalıştırma; yerel tepeden kaçışı göstermek için en iyi bireyi **yanlış tepede başlayan** bir örnek seçildi.*
+
+- **0. nesil:** 30 birey rastgele dağılmış; en iyisi **yanlış tepede** (yerel optimum).
+- **5. nesil:** Çaprazlama ve mutasyon bazı bireyleri en yüksek tepeye taşıdı; popülasyon iki tepe arasında bölünmüş.
+- **15. nesil ve sonrası:** Popülasyonun büyük kısmı **global optimumda** toplandı. Uzakta kalan tek tük noktalar **mutasyonun** ürünü — keşif hiç durmuyor.
+
+> 🎯 0. nesildeki en iyi bireyden başlayan bir **tepe tırmanma** (*hill climbing*) algoritması soldaki tepeye takılır kalırdı. GA'nın gücü, arama uzayına **aynı anda birçok noktadan** bakmasıdır.
+
+## 10.9 Neden Çalışır? Erken Yakınsama Nasıl Önlenir?
+
+- **Şema teoremi** (Holland): Kısa ve ortalamadan iyi gen kalıpları (**şemalar**) nesiller boyunca **çoğalır**. **Yapı taşı hipotezi:** GA, küçük iyi parçaları birleştirerek büyük iyi çözümler kurar.
+- **Erken yakınsama:** Popülasyonun, global optimumu bulmadan **birbirine benzemesidir.** ACO'daki **durgunluğun** karşılığıdır.
+- **Önlemleri:** mutasyonu artırmak · popülasyonu büyütmek · seçilim baskısını azaltmak (küçük turnuva, sıralama) · **nişleme** (benzer bireyleri cezalandırmak) · **ada modeli** (ayrı evrimleşen popülasyonlar arasında ara sıra göç) · araya rastgele yeni bireyler katmak
+
+## 10.10 Uygulama Alanları, Avantajlar, Dezavantajlar
+
+| Alan | Örnek |
+|---|---|
+| 📅 **Çizelgeleme** | Ders / sınav programı, vardiya, fabrika iş sıralama |
+| 🚚 **Rota** | TSP, araç rotalama |
+| 🛰️ **Mühendislik tasarımı** | NASA'nın **evrimsel anteni** (ST5 uzay aracı, 2006) — insanın aklına gelmeyecek eğri büğrü bir şekil; kanat profili, köprü tasarımı |
+| 📊 **Makine öğrenmesi** | Özellik seçimi, **hiperparametre** ayarı, sinir ağı mimarisi (**nöroevrim**) |
+| 💰 **Finans** | Portföy optimizasyonu, alım–satım kuralı üretme |
+| 🎮 **Oyun** | Strateji ve karakter evrimleştirme |
+
+| ✅ Avantajlar | ❌ Dezavantajlar |
+|---|---|
+| **Türev gerektirmez**, "kara kutu" problemlerde çalışır | En iyi çözümü **garanti etmez** |
+| Birçok noktadan arar → **yerel optimumdan kaçabilir** | Uygunluk hesabı pahalıysa **çok yavaş** |
+| **Paralelleştirmesi** çok kolay | **Parametre ayarına** duyarlı |
+| Ayrık, sürekli, karma her probleme uyarlanır | Kodlama ve uygunluk fonksiyonu tasarlamak **ustalık** ister |
+| Tek çözüm değil, **birçok iyi çözüm** verir | Olasılıksal → her çalıştırmada farklı sonuç |
+
+**Evrimsel ailenin diğer üyeleri:** **Evrim stratejileri** (Rechenberg & Schwefel, 1960'lar; gerçek değerli, mutasyon ağırlıklı) · **Genetik programlama** (Koza, 1992; **program** evrimleştirir) · **Diferansiyel evrim** (Storn & Price, 1997; sürekli problemler) · **NSGA-II** (Deb ve ark., 2002; **çok amaçlı** — hem ucuz hem sağlam gibi çelişen hedefler)
+
+## 10.11 🆚 GA — ACO — Ateşböceği
+
+| | **Genetik Algoritma** | **Karınca Kolonisi** | **Ateşböceği** |
+|---|---|---|---|
+| Aile | **Evrimsel** | Sürü zekâsı | Sürü zekâsı |
+| İlham | Doğal seçilim, genetik | Feromon izi | Işık |
+| Yeni çözüm nasıl oluşur? | Eski çözümleri **çaprazla + mutasyon** | Karınca **sıfırdan adım adım** kurar | Parlak olana doğru **hareket** |
+| Bilgi nerede saklanır? | **Popülasyonun genlerinde** | Ortamda (**feromon**) | Konumlarda |
+| Bireyler | Ölür, yerine **çocukları** gelir | Her iterasyonda yeni tur kurar | Aynı birey **yer değiştirir** |
+| Güçlü olduğu yer | Genel amaçlı: ayrık + sürekli | Graf / rota | Çok tepeli sürekli |
+| Takılma sorunu | Erken yakınsama | Durgunluk | Salınım |
+| Keşfi sağlayan | **Mutasyon** | Buharlaşma, rulet seçimi | Rastgele adım (α) |
+
+---
+
+# 11. Veri Bilimi (Data Science)
+
+## 11.1 Nedir?
+
+> **Veri bilimi**, ham veriden **istatistik, programlama ve alan bilgisini** birleştirerek **karar vermeye yarayan bilgi** çıkaran disiplinler arası alandır.
+
+![Veri bilimi Venn şeması](images/veri_bilimi_venn.png)
+
+*Drew Conway'in ünlü şemasından (2010) uyarlandı. **"Tehlikeli bölge"**: kod yazabilen ve konuyu bilen ama **istatistik bilmeyen** kişi — düzgün görünen ama **yanlış** sonuçlar üretir.*
+
+**Veriden bilgeliğe (DIKW piramidi):**
+
+| Basamak | Anlamı | Örnek |
+|---|---|---|
+| **Veri** (*data*) | Ham, bağlamsız kayıt | 39 |
+| **Enformasyon** (*information*) | Bağlam kazanmış veri | Hastanın ateşi 39 °C |
+| **Bilgi** (*knowledge*) | Örüntü ve kural | 39 °C yüksek ateştir, enfeksiyon belirtisi olabilir |
+| **Bilgelik** (*wisdom*) | Doğru eylem | Hastayı doktora yönlendir |
+
+### 🆚 Karıştırılan Kavramlar
+
+| Alan | Odak sorusu |
+|---|---|
+| **Veri bilimi** | Bu veriden **hangi kararı** çıkarabilirim? (uçtan uca süreç) |
+| **Veri analizi** | **Ne oldu, neden** oldu? |
+| **Veri madenciliği** | Büyük veride **gizli örüntü** var mı? (sürecin bir adımı) |
+| **Makine öğrenmesi** | Veriden **tahmin yapan model** nasıl kurulur? (araç) |
+| **Büyük veri** | Tek bilgisayara sığmayan veri **nasıl saklanır ve işlenir**? (altyapı) |
+| **İş zekâsı** (BI) | Geçmiş performans **panoda** nasıl görünür? |
+
+## 11.2 Büyük Veri: 5V
+
+| V | Anlamı | Örnek |
+|---|---|---|
+| **Volume** (Hacim) | Çok **büyük miktar** | Sosyal medyada günde milyarlarca paylaşım |
+| **Velocity** (Hız) | Çok **hızlı** gelmesi | Borsa, sensör akışı |
+| **Variety** (Çeşitlilik) | **Farklı türler** | Metin, video, konum, tablo |
+| **Veracity** (Doğruluk) | **Güvenilirlik** | Sahte hesap, bozuk sensör |
+| **Value** (Değer) | İşe **yaraması** | Değere dönüşmeyen veri sadece maliyettir |
+
+> 💡 İlk üçü (hacim, hız, çeşitlilik) klasik **3V**'dir (*Doug Laney, 2001*); diğerleri sonradan eklendi. Araçlar: **Hadoop** (diskte, toplu işleme), **Spark** (bellekte, çok daha hızlı), **Kafka** (akan veri).
+
+## 11.3 Veri Türleri
+
+| Yapısına göre | Açıklama | Örnek |
+|---|---|---|
+| **Yapısal** | Satır–sütun, sabit şema | SQL tablosu, Excel |
+| **Yarı yapısal** | Etiketli ama esnek | JSON, XML, e-posta |
+| **Yapısal olmayan** | Belirli bir düzeni yok (dünyadaki verinin **çoğu**) | Metin, resim, ses, video |
+
+**Ölçme düzeyleri** (hangi istatistiğin ve grafiğin kullanılacağını belirler):
+
+| Düzey | Sıralama var mı? | Fark anlamlı mı? | Gerçek sıfır? | Örnek |
+|---|---|---|---|---|
+| **Nominal** (sınıflama) | ❌ | ❌ | ❌ | Cinsiyet, şehir, renk |
+| **Ordinal** (sıralama) | ✅ | ❌ | ❌ | Memnuniyet (az–orta–çok), lig sırası |
+| **Aralık** (*interval*) | ✅ | ✅ | ❌ | Sıcaklık (°C) — 20 °C, 10 °C'nin "iki katı sıcak" **değildir** |
+| **Oran** (*ratio*) | ✅ | ✅ | ✅ | Boy, kilo, gelir — 20 kg, 10 kg'ın iki katıdır |
+
+## 11.4 Veri Bilimi Süreci: CRISP-DM
+
+![CRISP-DM süreci](images/veri_bilimi_sureci.png)
+
+| Aşama | Ne yapılır? | Örnek: müşteri kaybı (*churn*) |
+|---|---|---|
+| **1. İşi anlama** | Hedef ve başarı ölçütü belirlenir | "Aboneliğini iptal edecekleri önceden bul" |
+| **2. Veriyi anlama** | Toplama, keşfedici analiz | Arama kayıtları, fatura, şikâyetler |
+| **3. Veri hazırlama** | Temizleme, dönüştürme, özellik üretme | Eksik faturaları doldur, "son 3 aydaki şikâyet sayısı"nı üret |
+| **4. Modelleme** | Algoritma seçimi ve eğitim | Random Forest, lojistik regresyon |
+| **5. Değerlendirme** | İş hedefini karşılıyor mu? | Kaybedilecek müşterilerin ne kadarını yakaladık? |
+| **6. Yayına alma** | Gerçek kullanım + izleme | Riskli müşteriye otomatik kampanya |
+
+> 🎯 **Sınav cümlesi:** CRISP-DM **döngüseldir**, tek yönlü değil. Projede **en çok zamanı** genellikle model kurmak değil, **veri hazırlama** alır. En sık yapılan hata ise **1. adımı atlamaktır**: yanlış soruya verilen mükemmel cevap işe yaramaz.
+>
+> **Veri / kavram kayması** (*drift*): Dünya değişince model eskir (pandemi alışveriş alışkanlıklarını değiştirdi) → yayına alınan model **izlenmeli ve yeniden eğitilmelidir**.
+
+## 11.5 Veri Temizleme ve Hazırlama
+
+> ➡️ Normalizasyon, one-hot, dengesiz veri için **Bölüm 6.12**'ye bak.
+
+| Sorun | Çözümler | Dikkat |
+|---|---|---|
+| **Eksik değer** | Satırı sil · ortalama / **ortanca** / mod ile doldur · modelle tahmin et | **Neden** eksik olduğu önemli: geliri yüksek olanlar soruyu boş bıraktıysa silmek sonucu **çarpıtır** |
+| **Aykırı değer** | Kutu grafiğiyle bul · düzelt, sınırla veya sil | Hata mı, **gerçek ama nadir** mi? Dolandırıcılıkta aradığın şey zaten **aykırı değerdir** |
+| **Tekrar eden kayıt** | Tekilleştir | Aynı kişi iki farklı yazımla geçebilir |
+| **Tutarsız format** | Standartlaştır | "Istanbul / İstanbul / İST", 01.02 ↔ 02.01 |
+| **Farklı kaynaklar** | Ortak anahtarla birleştir | Eşleşmeyen kayıtlar sessizce kaybolabilir |
+
+**Özellik mühendisliği** (*feature engineering*): Ham veriden modele yarayacak **yeni özellik** üretmek. Doğum tarihi → **yaş**; tarih → **hafta sonu mu?**; boy + kilo → **vücut kitle indeksi**. Çoğu zaman algoritma değiştirmekten **daha çok** kazandırır.
+
+## 11.6 Keşfedici Veri Analizi (EDA)
+
+Modellemeden **önce** veriyi tanımaktır (*John Tukey, 1977*): dağılım nasıl, eksik var mı, aykırı var mı, neler ilişkili?
+
+| Kavram | Ne anlatır? | Dikkat |
+|---|---|---|
+| **Ortalama** | Denge noktası | Aykırı değerden **çok etkilenir** |
+| **Ortanca** (*medyan*) | Sıralanınca **ortadaki** | Aykırıya **dayanıklı** → gelir, ev fiyatında tercih edilir |
+| **Mod** | En sık görülen | **Nominal** veride (renk, şehir) kullanılabilen **tek** merkez ölçüsü |
+| **Standart sapma** | Veri ortalamadan ne kadar **yayılmış**? | Küçük = birbirine yakın değerler |
+| **Çeyrekler / IQR** | Ortadaki **%50**'nin genişliği | Kutu grafiğinin kutusu; aykırı tespitinde kullanılır |
+| **Çarpıklık** (*skewness*) | Dağılım simetrik mi? | Sağa çarpık (gelir): **ortalama > ortanca** |
+| **Korelasyon** | İki değişken **birlikte** mi değişiyor? | −1 ile +1 arası; sadece **doğrusal** ilişkiyi ölçer |
+
+> 🧠 **Neden ortanca?** Bir kafede 10 öğrenci otururken içeri bir milyarder girerse **ortalama** servet milyonlara fırlar, **ortanca** neredeyse hiç değişmez.
+
+### Neden Mutlaka Grafik Çizilir? — Anscombe Dörtlüsü
+
+![Anscombe dörtlüsü](images/anscombe.png)
+
+*Francis Anscombe'un (1973) dört veri kümesi: ortalama, varyans, korelasyon ve uydurulan doğru **neredeyse birebir aynı** — ama veriler tamamen farklı. **Sadece özet sayılara güvenme, veriyi çiz!***
+
+### Hangi Grafik Ne Zaman?
+
+![Veri görselleştirme türleri](images/veri_gorsellestirme.png)
+
+| Amaç | Grafik |
+|---|---|
+| Tek sayısal değişkenin **dağılımı** | Histogram, kutu grafiği |
+| **Kategorileri** karşılaştırma | Çubuk |
+| **Zamanla** değişim | Çizgi |
+| **İki** sayısal değişkenin ilişkisi | Saçılım (*scatter*) |
+| **Çok** değişkenin ilişkisi | Isı haritası (korelasyon matrisi) |
+| Bütünün **parçaları** | Yığılmış çubuk; pasta (en fazla birkaç dilim) |
+
+> ⚠️ **Yanıltıcı grafik hileleri:** çubuk grafikte ekseni **sıfırdan başlatmamak** (küçük fark dev görünür) · işine gelen zaman aralığını seçmek · 3B pasta · çift y ekseni.
+
+## 11.7 Analitiğin Dört Türü
+
+| Tür | Soru | Örnek |
+|---|---|---|
+| **Betimsel** (*descriptive*) | **Ne oldu?** | Satışlar geçen ay düştü |
+| **Tanısal** (*diagnostic*) | **Neden** oldu? | Rakip kampanya yaptı, kargo gecikti |
+| **Öngörücü** (*predictive*) | **Ne olacak?** | Gelecek ay da düşecek (ML) |
+| **Yönlendirici** (*prescriptive*) | **Ne yapmalıyız?** | Şu müşterilere şu indirimi ver (optimizasyon) |
+
+→ Aşağı indikçe **zorluk ve sağladığı değer** artar.
+
+## 11.8 Verinin Tuzakları
+
+| Tuzak | Açıklama | Klasik örnek |
+|---|---|---|
+| **Korelasyon ≠ nedensellik** ⭐ | Birlikte değişen iki şey birbirinin **nedeni olmayabilir** | Dondurma satışı arttıkça boğulmalar artar — ortak neden **yaz sıcağı** (*karıştırıcı değişken*) |
+| **Simpson paradoksu** | Gruplarda görülen eğilim, veriler **birleştirilince tersine** döner | Berkeley başvuruları (1973): toplamda kadınlar aleyhine görünen fark, bölüm bölüm bakınca kayboldu; kadınlar daha **zor** bölümlere başvurmuştu |
+| **Hayatta kalma yanlılığı** | Sadece **ayakta kalanlara** bakmak | II. Dünya Savaşı: *Abraham Wald*, dönen uçakların **delik olmayan** yerlerinin zırhlanmasını önerdi — oradan vurulanlar **dönemiyordu** |
+| **Örneklem yanlılığı** | Örneklem kitleyi **temsil etmiyor** | *Literary Digest* anketi (1936): milyonlarca cevap topladı, kazananı yine **yanlış** bildi |
+| **Doğrulama yanlılığı** | Sadece **görmek istediğini** aramak | Hipotezi destekleyen veriyi seçmek |
+| **Veri sızıntısı** | Test bilgisinin eğitime karışması | Bkz. Bölüm 6.12 |
+
+> 🎯 **Nedenselliği nasıl kanıtlarız?** En güçlü yol **rastgele kontrollü deney**, yazılımdaki adıyla **A/B testi**: kullanıcılar **rastgele** iki gruba ayrılır, sadece **tek şey** değiştirilir, fark karşılaştırılır. **p-değeri** küçükse (genelde 0,05'in altı) bu farkın "aslında hiç etki yokken" sadece **tesadüfen** çıkması pek olası değildir. ⚠️ p-değeri "hipotezin doğru olma olasılığı" **değildir**.
+
+## 11.9 Veri Nerede Durur?
+
+| | **Veritabanı** | **Veri ambarı** (*warehouse*) | **Veri gölü** (*lake*) |
+|---|---|---|---|
+| İçerik | Günlük **işlem** verisi | Temizlenmiş, **özetlenmiş** geçmiş veri | **Ham** veri, her türü |
+| Amaç | Uygulamayı çalıştırmak (**OLTP**) | Raporlama ve analiz (**OLAP**) | İleride kullanmak üzere saklamak, ML |
+| Şema | Yazarken belli | Yazarken belli | **Okurken** belirlenir |
+| Riski | Ağır analiz sistemi yavaşlatır | Kurulumu pahalı | Düzensiz bırakılırsa **veri bataklığı** |
+
+**ETL** (Çıkar → **Dönüştür** → Yükle): veri ambarının klasiği. **ELT** (Çıkar → Yükle → **Dönüştür**): önce ham yüklenir, sonra dönüştürülür; bulut ve veri göllerinde yaygın.
+
+## 11.10 Roller, Araçlar ve Etik
+
+| Rol | Ana işi |
+|---|---|
+| **Veri analisti** | Rapor, pano, "ne oldu?" |
+| **Veri bilimci** | Model kurma, deney, tahmin |
+| **Veri mühendisi** | Verinin **akışı ve altyapısı** (ETL, ambar) |
+| **ML mühendisi** | Modeli **ürüne** dönüştürme ve izleme (**MLOps**) |
+
+**Araçlar:** **Python** (pandas: tablo · NumPy: sayısal · Matplotlib / Seaborn: grafik · scikit-learn: ML) · **R** (istatistik) · **SQL** (veri çekme) · **Jupyter** (etkileşimli defter) · **Power BI / Tableau** (pano) · **Spark** (büyük veri)
+
+**Etik:** Kişisel veri **açık rıza veya başka bir yasal dayanakla**, belirli amaç için ve gerektiği kadar işlenir (**KVKK**, AB'de **GDPR**). İsim silmek tek başına **anonimlik sağlamaz**: doğum tarihi + posta kodu + cinsiyet birleşince kişi yeniden bulunabilir.
+
+---
+
+# 12. Konular Arası Bağlantılar (Büyük Resim)
 
 | Konu | İlham kaynağı | Bilgi nereden gelir? | Ne için kullanılır? |
 |---|---|---|---|
@@ -1439,13 +2135,22 @@ Beynin ateşleme (spike) tabanlı çalışmasını taklit eden modellere **Spiki
 | **Yapay Sinir Ağları** | **Beyindeki nöronlar** | Veriden — ağırlık güncelleme | Görüntü, ses, dil, derin öğrenme |
 | **Karınca Kolonisi** | **Karıncaların feromon izi** | Koloninin ortak "hafızası" (feromon) | **Ayrık** optimizasyon (rota, TSP) |
 | **Ateşböceği** | **Ateşböceklerinin ışığı** | Popülasyonun konumları | **Sürekli** optimizasyon |
+| **Bulanık Mantık** | İnsanın **muğlak dili** ("biraz sıcak") | Uzmanın sözel kuralları + üyelik fonksiyonları | Yumuşak kontrol, belirsiz bilgiyle karar |
+| **Genetik Algoritma** | **Doğal seçilim ve genetik** | Popülasyonun genleri | Genel amaçlı optimizasyon (ayrık + sürekli) |
+| **Veri Bilimi** | İstatistik + bilgisayar + alan bilgisi | Ham veri | Veriden **karar** çıkarmak (uçtan uca süreç) |
 | **Agentic AI** | İnsan gibi hedef odaklı davranış | LLM + araçlar + bellek | Gerçek dünyada çok adımlı görevleri **otonom** yapmak |
 
-> 💡 **Ortak fikir:** Doğa (beyin, karınca, ateşböceği) milyonlarca yıllık evrimle "optimize olmuş" çözümler sunar; YZ bunları taklit eder → **doğadan esinlenen hesaplama** (*nature-inspired computing*). ACO ve FA'da **basit bireylerin etkileşiminden** zekâ doğar (sürü zekâsı); beyinde de **basit nöronların etkileşiminden** bilinç doğar; Agentic AI'de de **ajanlar** birlikte çalışır.
+> 💡 **Ortak fikir:** Doğa (beyin, evrim, karınca, ateşböceği) milyonlarca yıllık evrimle "optimize olmuş" çözümler sunar; YZ bunları taklit eder → **doğadan esinlenen hesaplama** (*nature-inspired computing*). ACO ve FA'da **basit bireylerin etkileşiminden** zekâ doğar (sürü zekâsı); beyinde de **basit nöronların etkileşiminden** bilinç doğar; Agentic AI'de de **ajanlar** birlikte çalışır.
+
+**Konular birbirini nasıl tamamlar?**
+
+- **Veri bilimi** süreci yönetir → modelleme adımında **makine öğrenmesini** kullanır → **genetik algoritma** veya **ACO** bu modelin özelliklerini ve ayarlarını seçer.
+- **Uzman sistem** kuralları keskindir → **bulanık mantık** onları esnetir → **sinir ağı** (ANFIS) veya **genetik algoritma** bu kuralları veriden öğrenir / iyileştirir.
+- **Agentic AI** bu yöntemlerin hepsini **araç** olarak çağırabilir.
 
 ---
 
-# 10. Sınav Öncesi Hızlı Tekrar
+# 13. Sınav Öncesi Hızlı Tekrar
 
 ### 🐜 ACO
 - **Dorigo, 1992**, Ant System, **sürü zekâsı**, meta-sezgisel, **ayrık** problemler, klasik örnek **TSP**
@@ -1492,7 +2197,7 @@ Beynin ateşleme (spike) tabanlı çalışmasını taklit eden modellere **Spiki
 - Ortam: gözlemlenebilir/kısmi · deterministik/stokastik · epizodik/ardışık · statik/dinamik · ayrık/sürekli · tek/çoklu ajan
 - ReAct: **Düşünce → Eylem (araç) → Gözlem** tekrarı · Desenler: yansıtma, araç, planlama, çoklu ajan · RAG, MCP
 
-### 📊 ML Ölçütleri
+### 📊 ML Algoritmaları ve Ölçütleri
 - **Kesinlik:** "pozitif" dediklerimin ne kadarı doğru? · **Duyarlılık (TPR):** gerçek pozitiflerin ne kadarını yakaladım?
 - **Özgüllük:** gerçek negatiflerin ne kadarına "negatif" dedim? · **FPR:** sağlamlara verilen yanlış alarm oranı · **F1:** kesinlik + duyarlılık dengesi
 - FP = Tip I (yanlış alarm), FN = Tip II (kaçırma) · Kanser → duyarlılık, spam → kesinlik
@@ -1502,6 +2207,12 @@ Beynin ateşleme (spike) tabanlı çalışmasını taklit eden modellere **Spiki
 - Çok sınıflı matris: satır = gerçek → duyarlılık; sütun = tahmin → kesinlik; makro = sınıf ortalaması, mikro = doğruluk
 - KNN: K değişince sonuç değişir, K tek seçilir, normalizasyon şart · Naive Bayes: bağımsızlık varsayımı, sıfır frekans → Laplace
 - **Yanlılık ↔ varyans** = eksik ↔ aşırı öğrenme · eğitim / doğrulama / test · veri sızıntısı
+- **Bagging** = paralel, varyans ↓ (Random Forest) · **Boosting** = sırayla hataya odaklan, yanlılık ↓ (AdaBoost, XGBoost) · **Stacking** = üst model birleştirir
+- SVM: en geniş **marjin**, destek vektörleri, **çekirdek hilesi**; büyük C → aşırı öğrenme riski · Ağaç: ID3 kazanç, C4.5 kazanç oranı, CART Gini; **budama**
+- **Lasso (L1)** katsayıyı sıfırlar → özellik seçer; **Ridge (L2)** küçültür
+- K-means: K baştan, yuvarlak küme, **dirsek / siluet** · **DBSCAN**: yoğunluk, her şekil, gürültüyü ayırır · **Hiyerarşik**: dendrogram
+- **Apriori:** destek, güven, **kaldıraç** (> 1 ilişkili) · **Pekiştirmeli:** ajan, durum, eylem, ödül, politika; Q-öğrenme, ε-açgözlü
+- **Parametre** = model öğrenir; **hiperparametre** = sen seçersin
 
 ### ⚡ Nöron
 - Dendrit (al) → Soma (topla) → Akson tepeciği (eşik) → Akson (ilet) → Sinaps (aktar)
@@ -1513,9 +2224,43 @@ Beynin ateşleme (spike) tabanlı çalışmasını taklit eden modellere **Spiki
 - **Perceptron:** hata yapınca ağırlığı düzeltir; AND/OR öğrenir, **XOR öğrenemez** (doğrusal ayrılamaz → gizli katman, Minsky & Papert 1969)
 - Görme korteksi (V1 kenar → IT nesne) ↔ CNN katmanları · beyin ~20 W, paralel, hataya dayanıklı
 
+### 📘 YZ'ye Giriş
+- **Turing Testi** (1950): davranışı ölçer · **Çin Odası** (Searle, 1980): sembol işlemek ≠ anlamak · **Dartmouth 1956** = alanın doğuşu (McCarthy)
+- **YZ ⊃ ML ⊃ Derin öğrenme**; her YZ öğrenmez (uzman sistem, arama)
+- Dört bakış: insan gibi / rasyonel × düşünmek / davranmak → günümüzde **rasyonel ajan**
+- İki **YZ kışı**: 1970'ler ve 1980'lerin sonu · Derin öğrenme = büyük veri + GPU + algoritma
+- **Dar** (bugünkü hepsi) → Genel → Süper · Reaktif → sınırlı bellek → zihin teorisi → öz bilinç
+- **BFS** (kuyruk, eşit maliyette en kısa) · **DFS** (yığın, az bellek) · **A\*** = gelinen maliyet + tahmin; sezgisel **fazla tahmin etmemeli** · **Minimax + alfa–beta**
+
+### 🌫️ Bulanık Mantık
+- **Zadeh 1965**; üyelik 0–1 arası · Mamdani 1975 (ilk denetleyici) · Sendai metrosu 1987
+- **Bulanıklık ≠ olasılık**: "ne derece?" ↔ "olacak mı?"
+- **VE = min, VEYA = max, DEĞİL = 1'e tamamla** · üçüncü hâlin imkânsızlığı ve çelişmezlik **geçersiz**
+- Destek (üyelik > 0) · çekirdek (üyelik = 1) · α-kesimi · niteleyici (çok, biraz)
+- Bulanıklaştırıcı → çıkarım motoru + **kural tabanı** → durulaştırıcı (**centroid** en yaygın; MOM, bisector)
+- **Mamdani** çıktısı bulanık küme (okunur) · **Sugeno** çıktısı sayı / fonksiyon (hızlı) · ANFIS = sinir ağı + bulanık
+
+### 🧬 Genetik Algoritma
+- **Holland 1975**; **evrimsel** (sürü zekâsı değil), popülasyon tabanlı, meta-sezgisel
+- Kromozom = çözüm, gen = parça, **uygunluk** = kalite
+- Döngü: **uygunluk → seçilim → çaprazlama → mutasyon → (elitizm) → yeni nesil**
+- Seçilim: rulet, **turnuva**, sıralama · Elitizm: en iyi kaybolmaz
+- **Çaprazlama** yüksek oran, iyi parçaları birleştirir (sömürü) · **Mutasyon** düşük oran, yeni gen getirir (keşif)
+- TSP → **permütasyon kodlama**, OX / PMX (normal çaprazlama geçersiz tur üretir)
+- **Erken yakınsama** → mutasyonu, popülasyonu artır; seçilim baskısını azalt
+
+### 📈 Veri Bilimi
+- İstatistik + bilgisayar + **alan bilgisi** · DIKW: veri → enformasyon → bilgi → bilgelik
+- **5V:** hacim, hız, çeşitlilik, doğruluk, değer · yapısal / yarı yapısal / yapısal olmayan
+- Nominal → ordinal → aralık → oran (**gerçek sıfır** sadece oranda)
+- **CRISP-DM:** işi anla → veriyi anla → hazırla → modelle → değerlendir → yayına al (**döngüsel**; en çok zaman hazırlamada)
+- **Ortanca** aykırıya dayanıklı, ortalama değil · Anscombe → **mutlaka grafik çiz**
+- Betimsel (ne oldu) → tanısal (neden) → öngörücü (ne olacak) → yönlendirici (ne yapmalı)
+- **Korelasyon ≠ nedensellik** · Simpson paradoksu · hayatta kalma yanlılığı (Wald) · nedensellik için **A/B testi**
+
 ---
 
-# 11. Olası Sınav Soruları ve Cevapları
+# 14. Olası Sınav Soruları ve Cevapları
 
 > Cevapları görmek için soruya tıkla.
 
@@ -1869,6 +2614,233 @@ Perceptron girdi uzayını **tek bir doğru (hiperdüzlem)** ile ikiye ayırır;
 
 </details>
 
+### 📘 Yapay Zekâya Giriş
+
+<details>
+<summary><b>S49.</b> Turing Testi nedir? Çin Odası argümanı ona nasıl itiraz eder?</summary>
+
+**Turing Testi** (1950): Sorgulayıcı, yazışarak konuştuğu tarafın insan mı makine mi olduğunu ayırt edemezse makine testi geçer; yani zekâ **davranışa** bakılarak ölçülür. **Çin Odası** (Searle, 1980): Çince bilmeyen biri kural kitabıyla kusursuz Çince cevap verebilir ama hiçbir şey anlamaz. Demek ki doğru cevap üretmek (sembol işlemek) **anlamak** demek değildir; test geçilse bile makinenin gerçekten düşündüğü kanıtlanmaz.
+
+</details>
+
+<details>
+<summary><b>S50.</b> Yapay zekâ, makine öğrenmesi ve derin öğrenme arasındaki ilişkiyi açıklayınız.</summary>
+
+İç içe kümelerdir: **YZ** akıllı davranan tüm sistemleri kapsar; **makine öğrenmesi** YZ'nin veriden öğrenen dalıdır; **derin öğrenme** ise ML'nin çok katmanlı sinir ağları kullanan dalıdır ve özellikleri kendisi çıkarır. Her ML bir YZ'dir ama tersi doğru değildir: uzman sistemler, bulanık mantık ve arama algoritmaları veriden öğrenmez.
+
+</details>
+
+<details>
+<summary><b>S51.</b> "Yapay zekâ kışı" nedir? Neden yaşanmıştır?</summary>
+
+Abartılı beklentiler karşılanmayınca YZ'ye olan **ilginin ve fonların kesildiği** dönemlerdir. Birincisi 1970'lerde (yetersiz donanım, perceptron'un sınırları, tutulmayan vaatler), ikincisi 1980'lerin sonunda (uzman sistemlerin pahalı, kırılgan ve bakımı zor çıkması) yaşandı. 2010'larda büyük veri, GPU ve daha iyi algoritmalarla derin öğrenme alanı yeniden canlandırdı.
+
+</details>
+
+<details>
+<summary><b>S52.</b> BFS ve DFS'yi karşılaştırınız.</summary>
+
+**BFS** katman katman ilerler, **kuyruk** kullanır, adım maliyetleri eşitse **en kısa yolu bulur** ama çok bellek ister. **DFS** bir dalda sonuna kadar iner, **yığın** kullanır, az bellek ister ama en kısa yolu garanti etmez ve sonsuz dallarda kaybolabilir. İkisi de **kör (bilgisiz)** aramadır.
+
+</details>
+
+<details>
+<summary><b>S53.</b> A* algoritması nasıl çalışır? Kabul edilebilir sezgisel ne demektir?</summary>
+
+Her adımda **başlangıçtan buraya kadarki gerçek maliyet + hedefe tahmini uzaklık** toplamı en küçük olan düğümü genişletir. Böylece eşit maliyetli aramanın güvenilirliğini açgözlü aramanın yön bilgisiyle birleştirir. Sezgisel, gerçek uzaklığı **asla fazla tahmin etmiyorsa kabul edilebilirdir** (ör. kuş uçuşu mesafe) ve bu durumda A\* en iyi yolu bulur.
+
+</details>
+
+### 🌫️ Bulanık Mantık
+
+<details>
+<summary><b>S54.</b> Bulanık mantık nedir? Klasik mantıktan farkı nedir?</summary>
+
+Bir önermenin 0 ile 1 arasında bir **derecede** doğru olabildiği mantıktır (Zadeh, 1965). Klasik mantıkta bir eleman kümeye ya aittir ya değildir; 179 cm "kısa", 180 cm "uzun" olur. Bulanık mantıkta üyelik kademelidir; "biraz uzun" ifade edilebilir. Böylece insanın sözel ve muğlak bilgisi makineye aktarılır, kararlar **yumuşak** geçişli olur.
+
+</details>
+
+<details>
+<summary><b>S55.</b> Üyelik derecesi ile olasılık arasındaki fark nedir?</summary>
+
+**Üyelik derecesi** olayın **ne ölçüde** gerçekleştiğini, **olasılık** ise olayın **gerçekleşip gerçekleşmeyeceğini** anlatır. Bulanıklık tanımın muğlaklığından gelir ve ölçüm yapılsa da kalır (178 cm hâlâ "biraz uzun"dur); olasılıktaki belirsizlik sonuç belli olunca biter (zar atıldı, 4 geldi).
+
+</details>
+
+<details>
+<summary><b>S56.</b> Bulanık kümelerde VE, VEYA, DEĞİL işlemleri nasıl yapılır? Hangi klasik kurallar geçersizleşir?</summary>
+
+**VE:** derecelerin küçüğü (min). **VEYA:** büyüğü (max). **DEĞİL:** 1'e tamamlayan değer. **Üçüncü hâlin imkânsızlığı** ve **çelişmezlik** ilkeleri geçerliliğini kaybeder: yarı dolu bardak aynı anda hem kısmen dolu hem kısmen dolu değildir. De Morgan kuralları geçerli kalır.
+
+</details>
+
+<details>
+<summary><b>S57.</b> Bulanık bir denetleyicinin bileşenlerini çizerek açıklayınız.</summary>
+
+Keskin girdi → **bulanıklaştırıcı** (üyelik derecelerine çevirir) → **çıkarım motoru** (kural tabanındaki EĞER–İSE kurallarını kısmen ve aynı anda çalıştırıp birleştirir) → **durulaştırıcı** (tek sayıya çevirir) → keskin çıktı. **Kural tabanı** çıkarım motorunu besler ve uzman bilgisini içerir. Bkz. Bölüm 9.5.
+
+</details>
+
+<details>
+<summary><b>S58.</b> Durulaştırma neden gereklidir? İki yöntem açıklayınız.</summary>
+
+Çıkarım sonunda elde edilen şey bir **bulanık şekildir**; oysa motor, vana, fan gibi eyleyiciler **tek bir sayı** ister. **Ağırlık merkezi (centroid):** şeklin denge noktasını alır, tüm kuralları hesaba katar, en yaygın yöntemdir. **En büyüklerin ortası (MOM):** en yüksek düzlüğün ortasını alır, hızlıdır ama zayıf ateşlenen kuralları yok sayar.
+
+</details>
+
+<details>
+<summary><b>S59.</b> Mamdani ve Sugeno yöntemlerini karşılaştırınız.</summary>
+
+**Mamdani**'de kuralın sonucu bulanık kümedir ("fan hızlı"); okunması kolaydır, durulaştırması (ağırlık merkezi) yavaştır, uzman bilgisine dayalı sistemlerde tercih edilir. **Sugeno**'da sonuç sabit sayı veya girdilerin fonksiyonudur; ağırlıklı ortalamayla hızlı hesaplanır, kontrol ve veriden öğrenen sistemlerde (ANFIS) kullanılır.
+
+</details>
+
+### 🧬 Genetik Algoritma
+
+<details>
+<summary><b>S60.</b> Genetik algoritmanın adımlarını yazınız.</summary>
+
+1) Problem kromozom olarak kodlanır, uygunluk fonksiyonu tanımlanır. 2) Rastgele başlangıç popülasyonu üretilir. 3) Her bireyin uygunluğu hesaplanır. 4) **Seçilim** ile iyi bireyler ebeveyn olur. 5) **Çaprazlama** ile çocuklar üretilir. 6) **Mutasyon** ile birkaç gen rastgele değiştirilir. 7) Elitizmle en iyiler korunarak yeni nesil oluşur. 8) Durma kriteri sağlanana kadar 3'ten itibaren tekrarlanır, en iyi birey döndürülür.
+
+</details>
+
+<details>
+<summary><b>S61.</b> Çaprazlama ve mutasyonun görevlerini karşılaştırınız.</summary>
+
+**Çaprazlama** iki ebeveynin iyi parçalarını birleştirir, var olan genetik malzemeyi kullanır (ağırlıklı **sömürü**) ve yüksek oranda uygulanır. **Mutasyon** tek bireyde rastgele değişiklik yapar, popülasyonda hiç bulunmayan veya kaybolmuş genleri getirir (**keşif**) ve düşük oranda uygulanır. Mutasyon olmazsa popülasyon tekdüzeleşip yerel optimuma takılabilir; aşırı olursa algoritma rastgele aramaya döner.
+
+</details>
+
+<details>
+<summary><b>S62.</b> Rulet tekerleği ve turnuva seçilimini açıklayınız.</summary>
+
+**Rulet:** Her bireye uygunluğuyla orantılı bir dilim verilir ve tekerlek çevrilir; çok üstün bir birey tekerleği ele geçirip erken yakınsamaya yol açabilir. **Turnuva:** Popülasyondan rastgele birkaç birey seçilir, en iyisi ebeveyn olur; hızlıdır ve seçilim baskısı turnuva büyüklüğüyle kolayca ayarlanır. İkisinde de zayıf bireylerin **küçük de olsa** şansı vardır, bu da çeşitliliği korur.
+
+</details>
+
+<details>
+<summary><b>S63.</b> Elitizm nedir? Faydası ve riski nedir?</summary>
+
+En iyi bir veya birkaç bireyin çaprazlama ve mutasyona uğramadan **aynen** yeni nesle aktarılmasıdır. **Faydası:** Bulunan en iyi çözüm asla kaybolmaz. **Riski:** Elit sayısı fazla olursa bu bireyler popülasyonu ele geçirir, çeşitlilik azalır ve erken yakınsama olur.
+
+</details>
+
+<details>
+<summary><b>S64.</b> GA ile TSP çözülürken neden özel çaprazlama operatörleri gerekir?</summary>
+
+TSP'de kromozom şehirlerin **sırasıdır** (permütasyon) ve her şehir tam bir kez geçmelidir. Klasik tek noktalı çaprazlama bazı şehirleri **iki kez**, bazılarını **hiç** içermeyen geçersiz turlar üretir. Bu yüzden permütasyonu bozmayan **OX** (sıralı) veya **PMX** (kısmi eşlemeli) çaprazlama, mutasyon olarak da iki şehrin **yer değiştirmesi** kullanılır.
+
+</details>
+
+<details>
+<summary><b>S65.</b> Erken yakınsama nedir? Nasıl önlenir?</summary>
+
+Popülasyonun global optimuma ulaşmadan birbirine benzemesi ve gelişmenin durmasıdır. **Nedenleri:** küçük popülasyon, düşük mutasyon, yüksek seçilim baskısı, aşırı elitizm. **Önlemler:** mutasyonu ve popülasyonu artırmak, küçük turnuva veya sıralama seçilimi, nişleme, ada modeli, araya rastgele yeni bireyler katmak.
+
+</details>
+
+<details>
+<summary><b>S66.</b> Genetik algoritma ile karınca kolonisi optimizasyonunu karşılaştırınız.</summary>
+
+İkisi de doğadan esinlenen, popülasyon tabanlı, olasılıksal meta-sezgisellerdir ve en iyi çözümü garanti etmez. **GA evrimseldir:** yeni çözümler eski çözümlerin çaprazlanması ve mutasyonuyla oluşur, bilgi popülasyonun genlerinde taşınır. **ACO sürü zekâsıdır:** her karınca çözümü sıfırdan adım adım kurar, bilgi ortamdaki feromonda saklanır. GA genel amaçlıdır (ayrık + sürekli); ACO özellikle graf ve rota problemlerinde güçlüdür. Keşfi GA'da mutasyon, ACO'da buharlaşma ve olasılıksal seçim sağlar.
+
+</details>
+
+### 📈 Veri Bilimi
+
+<details>
+<summary><b>S67.</b> Veri bilimi nedir? Hangi disiplinlerin kesişimidir?</summary>
+
+Ham veriden karar vermeye yarayan bilgi çıkaran disiplinler arası alandır; **matematik/istatistik, bilgisayar bilimi ve alan bilgisinin** kesişimidir. Alan bilgisi olmadan doğru soru sorulamaz, istatistik olmadan sonuçlar yanıltıcı olabilir, programlama olmadan büyük veri işlenemez.
+
+</details>
+
+<details>
+<summary><b>S68.</b> Büyük verinin 5V özelliğini açıklayınız.</summary>
+
+**Hacim** (Volume): çok büyük miktar. **Hız** (Velocity): verinin hızla üretilip işlenmesi. **Çeşitlilik** (Variety): metin, görüntü, sensör gibi farklı türler. **Doğruluk** (Veracity): verinin güvenilirliği. **Değer** (Value): veriden işe yarar sonuç çıkması.
+
+</details>
+
+<details>
+<summary><b>S69.</b> CRISP-DM aşamalarını yazınız. Neden döngüseldir?</summary>
+
+**İşi anlama → veriyi anlama → veri hazırlama → modelleme → değerlendirme → yayına alma.** Döngüseldir çünkü her aşama öncekine geri döndürebilir: veri incelenince hedef değişebilir, model yeni bir veri dönüşümü isteyebilir, değerlendirmede iş hedefi tutmazsa başa dönülür; yayına alınan model de zamanla eskidiği için yenilenir. En çok zamanı genellikle veri hazırlama alır.
+
+</details>
+
+<details>
+<summary><b>S70.</b> Korelasyon neden nedensellik anlamına gelmez? Nedensellik nasıl gösterilir?</summary>
+
+İki değişken, ikisini de etkileyen **üçüncü bir değişken** yüzünden veya tesadüfen birlikte değişebilir: dondurma satışı ile boğulmalar birlikte artar çünkü ikisini de yaz sıcağı artırır. Nedenselliği göstermenin en güçlü yolu **rastgele kontrollü deneydir (A/B testi)**: katılımcılar rastgele gruplara ayrılır, tek bir etken değiştirilir ve sonuçlar karşılaştırılır.
+
+</details>
+
+<details>
+<summary><b>S71.</b> Ortalama ile ortanca arasındaki fark nedir? Hangisi ne zaman tercih edilir?</summary>
+
+**Ortalama** tüm değerlerin denge noktasıdır ve aykırı değerlerden çok etkilenir; **ortanca** sıralı verinin ortasındaki değerdir ve aykırılara dayanıklıdır. Dağılım simetrikse ortalama uygundur; gelir, ev fiyatı gibi **çarpık** dağılımlarda ortanca gerçeği daha iyi yansıtır.
+
+</details>
+
+<details>
+<summary><b>S72.</b> Betimsel, tanısal, öngörücü ve yönlendirici analitiği birer örnekle açıklayınız.</summary>
+
+**Betimsel:** ne oldu? (satışlar düştü). **Tanısal:** neden oldu? (kargo gecikmeleri arttı). **Öngörücü:** ne olacak? (gelecek ay da düşecek — makine öğrenmesi). **Yönlendirici:** ne yapmalıyız? (şu bölgede kargo firmasını değiştir — optimizasyon).
+
+</details>
+
+<details>
+<summary><b>S73.</b> Eksik veriyle nasıl başa çıkılır? Satır silmek neden her zaman doğru değildir?</summary>
+
+Satır silinebilir; ortalama, ortanca veya mod ile doldurulabilir; başka özelliklerden modelle tahmin edilebilir; "eksikti" bilgisi ayrı bir özellik yapılabilir. Eksiklik **rastgele değilse** (ör. yüksek gelirliler geliri yazmıyorsa) satır silmek örneklemi çarpıtır ve sonuçları **yanlı** hâle getirir; ayrıca veri kaybına yol açar.
+
+</details>
+
+### 📊 Makine Öğrenmesi Algoritmaları (Ek)
+
+<details>
+<summary><b>S74.</b> Bagging ve boosting arasındaki fark nedir?</summary>
+
+**Bagging**'de modeller rastgele örneklemlerle **paralel ve bağımsız** eğitilir, sonuçlar oylanır; **varyansı** (aşırı öğrenmeyi) azaltır — Random Forest. **Boosting**'de modeller **sırayla** eğitilir, her model öncekinin hatalarına odaklanır; **yanlılığı** azaltır ama gürültüye duyarlıdır ve çok turda aşırı öğrenebilir — AdaBoost, XGBoost.
+
+</details>
+
+<details>
+<summary><b>S75.</b> SVM'de marjin, destek vektörü ve çekirdek hilesi nedir?</summary>
+
+**Marjin** karar sınırı ile en yakın örnekler arasındaki boşluktur; SVM bunu en geniş yapan sınırı seçer. **Destek vektörleri** sınıra en yakın olan ve sınırı belirleyen örneklerdir; diğerleri silinse sınır değişmez. **Çekirdek hilesi**, düzlemde doğrusal ayrılamayan veriyi daha yüksek boyutta ayırmayı, o boyuta açıkça geçmeden sağlar (polinom, RBF).
+
+</details>
+
+<details>
+<summary><b>S76.</b> K-means ile DBSCAN'i karşılaştırınız.</summary>
+
+**K-means** küme sayısını baştan ister, yuvarlak kümeler varsayar ve aykırı değerleri de zorla bir kümeye atar; büyük veride hızlıdır. **DBSCAN** yoğun bölgeleri küme sayar, K istemez, hilal gibi **her şekli** bulabilir ve seyrek noktaları **gürültü** olarak ayırır; ama kümelerin yoğunlukları çok farklıysa zorlanır.
+
+</details>
+
+<details>
+<summary><b>S77.</b> Birliktelik kurallarında destek, güven ve kaldıraç nedir?</summary>
+
+**Destek:** ürünlerin birlikte geçtiği alışverişlerin tüm alışverişlere oranı. **Güven:** ilk ürünü alanların ne kadarının ikinciyi de aldığı. **Kaldıraç:** bu birlikteliğin tesadüfe göre ne kadar güçlü olduğu; 1'den büyükse ürünler gerçekten ilişkilidir. İkinci ürün zaten çok popülerse güven tek başına yanıltır, bu yüzden kaldıraca da bakılır.
+
+</details>
+
+<details>
+<summary><b>S78.</b> Pekiştirmeli öğrenmeyi denetimli öğrenmeden ayıran nedir? Temel kavramlarını yazınız.</summary>
+
+Denetimli öğrenmede her örneğin **doğru cevabı** verilir; pekiştirmelide ajan yalnızca **ödül veya ceza** alır, üstelik ödül **gecikmeli** gelebilir ve ajanın eylemleri göreceği sonraki verileri de değiştirir. Kavramlar: **ajan, ortam, durum, eylem, ödül, politika, değer.** Ajan, **keşif–sömürü** dengesini kurarak (ör. ε-açgözlü) uzun vadeli toplam ödülü en üst düzeye çıkarır. Örnekler: Q-öğrenme, AlphaGo.
+
+</details>
+
+<details>
+<summary><b>S79.</b> Parametre ile hiperparametre arasındaki fark nedir?</summary>
+
+**Parametre** eğitim sırasında **modelin veriden öğrendiği** değerdir (sinir ağı ağırlıkları, regresyon katsayıları). **Hiperparametre** eğitimden önce **insanın belirlediği** ayardır (KNN'de K, ağaç derinliği, öğrenme oranı). Hiperparametreler **doğrulama kümesinde** ızgara arama veya rastgele aramayla seçilir; test kümesi bu iş için kullanılmaz.
+
+</details>
+
 ---
 
 ## 📚 Kaynaklar
@@ -1887,5 +2859,14 @@ Perceptron girdi uzayını **tek bir doğru (hiperdüzlem)** ile ikiye ayırır;
 - Forgy, C. — Rete algoritması, *Artificial Intelligence*, 1982
 - Yao, S. ve ark. — "ReAct: Synergizing Reasoning and Acting in Language Models", 2022
 - Minsky, M., Papert, S. — *Perceptrons*, 1969 (XOR problemi)
+- Takagi, T., Sugeno, M. — bulanık modelleme, *IEEE Trans. Systems, Man, and Cybernetics*, 1985; Jang, J.-S. R. — ANFIS, 1993
+- Holland, J. H. — *Adaptation in Natural and Artificial Systems*, 1975
+- Goldberg, D. E. — *Genetic Algorithms in Search, Optimization, and Machine Learning*, 1989
+- Turing, A. M. — "Computing Machinery and Intelligence", *Mind*, 1950; Searle, J. — "Minds, Brains, and Programs", 1980
+- Breiman, L. — "Random Forests", *Machine Learning*, 2001; Chen, T., Guestrin, C. — "XGBoost", 2016
+- Ester, M. ve ark. — DBSCAN, *KDD*, 1996; Agrawal, R., Srikant, R. — Apriori, *VLDB*, 1994
+- Sutton, R. S., Barto, A. G. — *Reinforcement Learning: An Introduction*, MIT Press
+- Chapman, P. ve ark. — *CRISP-DM 1.0*, 2000; Tukey, J. W. — *Exploratory Data Analysis*, 1977
+- Anscombe, F. J. — "Graphs in Statistical Analysis", *The American Statistician*, 1973
 
-> 🍀 **Sınavda başarılar!** Son tekrar için [Bölüm 10](#10-sınav-öncesi-hızlı-tekrar)'u ve ACO'nun [üç temel mekanizmasını](#15-algoritmanın-üç-temel-mekanizması) mutlaka gözden geçir.
+> 🍀 **Sınavda başarılar!** Son tekrar için [Bölüm 13](#13-sınav-öncesi-hızlı-tekrar)'ü ve ACO'nun [üç temel mekanizmasını](#15-algoritmanın-üç-temel-mekanizması) mutlaka gözden geçir.
